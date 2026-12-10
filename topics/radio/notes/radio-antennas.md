@@ -82,3 +82,20 @@ Aby energia przeszła sprawnie między radiem, kablem koncentrycznym a anteną, 
 **`SWR` (*Standing Wave Ratio*):** miara dopasowania anteny do kabla i radia:
 * Przy **odbiorze** wysoki `SWR` oznacza jedynie stratę części sygnału (niczego nie uszkodzi).
 * Przy **nadawaniu** niedopasowana antena odbija część mocy z powrotem kablem do radia — co grozi przegrzaniem i uszkodzeniem końcówki mocy.
+
+---
+
+## 6. Antena ferrytowa w praktyce (`LW` / `MW`)
+
+* **Jak działa:** wewnątrz radia leży poziomy pręt z kruchego ferrytu owinięty cewką. Ponieważ fale długie i średnie mają setki–tysiące metrów długości, ferryt skupia składową magnetyczną ($H$) fali w małym rdzeniu zamiast wielkiego drutu.
+* **Obsługa na co dzień:** na `LW`/`MW` teleskop nie pracuje (w Tecsunie PL-330 domyślny tryb **`CH-A`** słucha wyłącznie z ferrytu; przytrzymanie **`3`** na włączonym radiu przełącza na **`CH-5`**, czyli teleskop i gniazdo `3,5 mm`).
+* **Kierunkowość:** przód i tył obudowy dają maksymalny odbiór, a lewy i prawy bok to „martwe punkty” (*null*) — obracając radiem jak kompasem można wyciszyć zakłócenia z ładowarek i zasilaczy.
+* **Zewnętrzna pętla / drut:** prosta pętla nawinięta z drutu postawiona obok radia sprzęga się z ferrytem magnetycznie (często daje w bloku czystszy efekt niż długi drut w `CH-5`).
+
+---
+
+## 7. Przesterowanie odbiornika (*overload*)
+
+* **Co to jest:** sytuacja, w której do układu wejściowego lub DSP wpada z anteny zbyt silny sygnał naraz i przekracza górny zakres układu.
+* **Objawy:** „duchy” silnych stacji (np. przebijający FM lub `225 kHz`) na innych częstotliwościach (intermodulacja), „oślepienie” przez układ **`AGC`** (słabe stacje DX znikają, bo silny sygnał skręca czułość radia w dół) oraz charczenie dźwięku.
+* **W praktyce na małym radiu DSP:** do przenośnego odbiornika (jak Tecsun PL-330) lepiej używać krótkiego drutu (**`3–8 m`** na `SW`) niż `20–30 m` przewodu w mieście, bo krótszy drut rzadziej przesterowuje czułe wejście.
