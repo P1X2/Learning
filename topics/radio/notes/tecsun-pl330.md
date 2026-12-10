@@ -75,3 +75,12 @@ Przeznaczona głównie na fale krótkie i wyjazdy — nie nadpisuje stałej pami
 * **Skanowanie w `ETM`:** kliknij krótko **`ETM`** (pojawi się napis `ETM`), następnie **przytrzymaj `ETM`**, aż radio przeskanuje pasmo. Nowy skan nadpisuje poprzednią listę w danym banku. Wyjście: kliknij `ETM` lub `VF/VM`.
 * **Usuwanie pojedynczej stacji z `ETM`:** w trybie `ETM` najedź na stację $\rightarrow$ przytrzymaj **`DELETE` (`←`)** do napisu `dEL` $\rightarrow$ potwierdź krótkim **`DELETE` (`←`)** w ciągu ~3 s.
 * **Czyszczenie CAŁEJ pamięci (`ETM` + `VM` naraz):** **wyłącz** radio $\rightarrow$ przytrzymaj **`DELETE` (`←`)** do migającego `dEL ALL` $\rightarrow$ w ciągu ~3 s kliknij krótko **`POWER`**.
+
+---
+
+## 4. Odczyt parametrów sygnału (`DISPLAY`: `dBu` i `SNR`)
+
+Krótkie klikanie **`DISPLAY`** przełącza prawy górny róg ekranu m.in. na miernik sygnału **`dBu` / `SNR`**:
+* **`dBu` (skrót ekranowy od `dBµV`):** łączna siła sygnału na antenie (stacja + szum razem) względem `1 µV`.
+* **`SNR` (w `dB`):** odstęp samej stacji od szumu tła — najważniejszy wskaźnik czystości odbioru.
+* Szczegółowe wyjaśnienie skali decybelowej i konkretnych progów: [Decybele (`dB`), `dBu` (`dBµV`) i `SNR`](radio-decibels-and-snr.md).

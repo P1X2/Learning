@@ -12,7 +12,8 @@ Notatki z nauki radiotechniki, częstotliwości i nasłuchu.
 | [Propagacja fal radiowych i skywave](notes/radio-wave-propagation-and-skywave.md) | Drogi fali, warstwy D/E/F, mechanizm skywave (`LUF`/`MUF`, *skip zone*, `NVIS`) i pogoda kosmiczna |
 | [Modulacje radiowe (`CW`, `AM`, `SSB`, `FM`)](notes/radio-modulations.md) | Szczegółowe omówienie modulacji, widma, rozkładu mocy i wykresy w [`resources/`](resources/) |
 | [Podstawy teorii anten](notes/radio-antennas.md) | Rezonans ($\lambda/2$, $\lambda/4$), polaryzacja, kierunkowość/zysk (`dBi`/`dBd`), impedancja, `SWR`, ferryt i przesterowanie |
-| [Tecsun PL-330 — przewodnik krok po kroku](notes/tecsun-pl330.md) | Ustawienia startowe pod Polskę, `VF`/`VM`, `STEP`, `ETM+` i pamięć (rozbudowywane) |
+| [Decybele (`dB`), `dBu` (`dBµV`) i `SNR`](notes/radio-decibels-and-snr.md) | Skala decybelowa, znaczenie `dBµV` na ekranie Tecsuna oraz ocena jakości przez `SNR` |
+| [Tecsun PL-330 — przewodnik krok po kroku](notes/tecsun-pl330.md) | Ustawienia startowe pod Polskę, `VF`/`VM`, `STEP`, `ETM+`, pamięć i `DISPLAY` (rozbudowywane) |
 
 ## Zasoby (`resources/`)
 
