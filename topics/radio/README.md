@@ -11,10 +11,12 @@ Notatki z nauki radiotechniki, częstotliwości i nasłuchu.
 | [Podstawy częstotliwości radiowych, DX i skok fal średnich](notes/radio-frequencies-basics.md) | Podział widma ITU, długość fali, pojęcie DX oraz skok `9 kHz` vs `10 kHz` na MW |
 | [Propagacja fal radiowych i skywave](notes/radio-wave-propagation-and-skywave.md) | Drogi fali, warstwy D/E/F, mechanizm skywave (`LUF`/`MUF`, *skip zone*, `NVIS`) i pogoda kosmiczna |
 | [Modulacje radiowe (`CW`, `AM`, `SSB`, `FM`)](notes/radio-modulations.md) | Szczegółowe omówienie modulacji, widma, rozkładu mocy i wykresy w [`resources/`](resources/) |
+| [Podstawy teorii anten](notes/radio-antennas.md) | Rezonans ($\lambda/2$, $\lambda/4$), polaryzacja, kierunkowość/zysk (`dBi`/`dBd`), impedancja i `SWR` |
 
 ## Zasoby (`resources/`)
 
-* Wykresy SVG do notatki o modulacjach: `modulation-cw.svg`, `modulation-am.svg`, `modulation-ssb.svg`, `modulation-fm.svg`, `modulation-summary.svg`.
+* Wykresy SVG do modulacji: `modulation-cw.svg`, `modulation-am.svg`, `modulation-ssb.svg`, `modulation-fm.svg`, `modulation-summary.svg`.
+* Rysunki SVG do anten: `antenna-resonance.svg`, `antenna-polarization.svg`, `antenna-patterns.svg`, `antenna-impedance-swr.svg`.
 
 ## Ćwiczenia i laby (`labs/`)
 
