@@ -9,6 +9,7 @@ Notatki z nauki radiotechniki, częstotliwości i nasłuchu.
 | Notatka | Opis |
 | :--- | :--- |
 | [Podstawy częstotliwości radiowych, DX i skok fal średnich](notes/radio-frequencies-basics.md) | Podział widma ITU, długość fali, pojęcie DX oraz skok `9 kHz` vs `10 kHz` na MW |
+| [Propagacja fal radiowych i skywave](notes/radio-wave-propagation-and-skywave.md) | Drogi fali, warstwy D/E/F, mechanizm skywave (`LUF`/`MUF`, *skip zone*, `NVIS`) i pogoda kosmiczna |
 
 ## Ćwiczenia i laby (`labs/`)
 
