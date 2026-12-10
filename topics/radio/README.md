@@ -8,7 +8,7 @@ Notatki z nauki radiotechniki, częstotliwości i nasłuchu.
 
 | Notatka | Opis |
 | :--- | :--- |
-| — | Brak notatek (startujemy od podstaw) |
+| [Podstawy częstotliwości radiowych, DX i skok fal średnich](notes/radio-frequencies-basics.md) | Podział widma ITU, długość fali, pojęcie DX oraz skok `9 kHz` vs `10 kHz` na MW |
 
 ## Ćwiczenia i laby (`labs/`)
 
