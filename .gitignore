@@ -1,0 +1,30 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Obsidian (zachowaj konfigurację vaulta, ignoruj stan lokalnego okna/cache)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / JS / TS
+node_modules/
+dist/
+build/
+.next/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
