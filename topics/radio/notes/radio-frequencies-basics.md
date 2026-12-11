@@ -103,3 +103,42 @@ Te pasma przebijają jonosferę (nie odbiera ich zwykły odbiornik HF jak Tecsun
 | **`6 m`** | `50,000 – 52,000 MHz` *(w USA/AU do `54 MHz`)* | **„The Magic Band”** | Na granicy `HF`/`VHF`. Zazwyczaj ciche i lokalne jak `VHF`, ale podczas letnich zjawisk ***Sporadic-E*** nagle otwiera się na łączności krajowe i międzynarodowe nawet przy małej mocy. |
 | **`2 m`** | `144,000 – 146,000 MHz` *(w USA do `148 MHz`)* | **Główne pasmo lokalne `VHF`** | Najpopularniejsze pasmo do łączności lokalnych, ręczniaków, aut i sieci **przemienników** (na wzgórzach/wieżach). W Polsce główne wywołanie `FM` to `145,500 MHz` (w filmie podano amerykańskie `146,520 MHz`). |
 | **`70 cm`** | `430,000 – 440,000 MHz` *(w USA `420–450 MHz`)* | **Miejskie pasmo `UHF`** | Krótsze anteny niż na `2 m`; gorzej przebija się przez gęsty las, ale **znacznie lepiej przenika przez beton i zabudowę miejską**. Popularne do przemienników oraz cyfrowego głosu (**DMR**, D-STAR, Fusion). |
+
+---
+
+## 6. Rozgłośnie (`49 m`, `41 m`...) vs Krótkofalowcy (`40 m`, `20 m`...) — skąd ta zbieżność?
+
+Na falach krótkich (`HF`) **pasma rozgłośni międzynarodowych (`AM`)** i **pasma krótkofalarskie (`SSB`/`CW`)** przeplatają się na jednej osi częstotliwości tuż obok siebie — a czasem wręcz się stykają! Oba światy nazywają swoje wycinki od przybliżonej długości fali w metrach, dlatego łatwo je pomylić:
+
+* **Zasada na Tecsunie PL-330 (klawisze `<` / `>`):**
+  * W trybie **`AM`** przyciski `<` / `>` przeskakują po pasmach **rozgłośniowych** (`120 m`, `90 m`, `75 m`, `60 m`, `49 m`, `41 m`, `31 m`, `25 m`, `22 m`, `19 m`, `16 m`, `15 m`, `13 m`, `11 m`).
+  * Po włączeniu trybu **`SSB`** te same przyciski `<` / `>` przełączają się na pasma **krótkofalarskie** (`160 m`, `80 m`, `40 m`, `20 m` itd.)!
+
+### Oś częstotliwości `HF`: jak leżą obok siebie
+
+| Częstotliwość | Kto tam nadaje? | Pasmo metrowe | Modulacja |
+| :--- | :--- | :--- | :--- |
+| `1,810 – 2,000 MHz` | Krótkofalowcy | **`160 m`** | `LSB` / `CW` |
+| `3,500 – 3,800 MHz` | Krótkofalowcy | **`80 m`** | `LSB` / `CW` |
+| `5,900 – 6,200 MHz` | **Rozgłośnie radiowe** | **`49 m`** | `AM` |
+| `7,000 – 7,200 MHz` | Krótkofalowcy | **`40 m`** | `LSB` / `CW` |
+| `7,200 – 7,450 MHz` | **Rozgłośnie radiowe** *(styk z `40 m` na `7,200 MHz`!)* | **`41 m`** | `AM` |
+| `9,400 – 9,900 MHz` | **Rozgłośnie radiowe** | **`31 m`** | `AM` |
+| `10,100 – 10,150 MHz` | Krótkofalowcy (tylko `CW`/cyfra) | **`30 m`** | `CW` / cyfra |
+| `11,600 – 12,100 MHz` | **Rozgłośnie radiowe** | **`25 m`** | `AM` |
+| `13,570 – 13,870 MHz` | **Rozgłośnie radiowe** | **`22 m`** | `AM` |
+| `14,000 – 14,350 MHz` | Krótkofalowcy | **`20 m`** | `USB` / `CW` |
+| `15,100 – 15,800 MHz` | **Rozgłośnie radiowe** | **`19 m`** | `AM` |
+| `17,480 – 17,900 MHz` | **Rozgłośnie radiowe** | **`16 m`** | `AM` |
+| `18,068 – 18,168 MHz` | Krótkofalowcy | **`17 m`** | `USB` / `CW` |
+| `18,900 – 19,020 MHz` | **Rozgłośnie radiowe** | **`15 m` (rozgłośniowe)** | `AM` |
+| `21,000 – 21,450 MHz` | Krótkofalowcy | **`15 m` (amatorskie)** | `USB` / `CW` |
+| `21,450 – 21,850 MHz` | **Rozgłośnie radiowe** *(styk z `15 m` na `21,450 MHz`!)* | **`13 m`** | `AM` |
+| `24,890 – 24,990 MHz` | Krótkofalowcy | **`12 m`** | `USB` / `CW` |
+| `25,600 – 26,100 MHz` | **Rozgłośnie radiowe** | **`11 m`** *(tuż wyżej ok. `27 MHz` jest CB-radio)* | `AM` |
+| `28,000 – 29,700 MHz` | Krótkofalowcy | **`10 m`** | `USB` / `CW` / `FM` |
+
+> [!TIP]
+> **Uwaga na dwie pułapki sąsiedztwa:**
+> 1. **`40 m` (`7,000–7,200`) i `41 m` (`7,200–7,450`):** stykają się na `7,200 MHz`. Co więcej, w Ameryce krótkofalowcy pracują aż do `7,300 MHz`, więc wieczorem na `7,200–7,300 MHz` potrafi być słychać zarówno głośne stacje radiowe AM z Europy/Azji, jak i amerykańskich krótkofalowców!
+> 2. **Nazwa `15 m` występuje dwa razy:** istnieje małe pasmo rozgłośniowe **`15 m`** (`18,900–19,020 MHz` w AM) oraz dużo bardziej znane pasmo krótkofalarskie **`15 m`** (`21,000–21,450 MHz` w USB/CW) — to dwie zupełnie różne częstotliwości.
