@@ -6,7 +6,8 @@ tags:
   - frequencies
   - dx
   - mw
-updated: 2026-12-10
+  - ham-radio
+updated: 2026-12-11
 ---
 
 # Podstawy częstotliwości radiowych, DX i skok fal średnich
@@ -67,3 +68,38 @@ Międzynarodowy Związek Telekomunikacyjny (**ITU**) dzieli widmo co dekadę dł
 
 * W Europie ustaw radio na **`9 kHz`**, inaczej (przy `10 kHz`) będziesz przeskakiwać przez środek stacji (np. z `540` na `550`, omijając `549 kHz`).
 * Krok **`10 kHz`** (lub drobne strojenie co `1 kHz`) przydaje się w Polsce podczas nocnego **transatlantyckiego DX**, gdy polujesz na stacje ze wschodniego wybrzeża USA/Kanady.
+
+---
+
+## 5. Główne pasma krótkofalarskie (od `160 m` do `70 cm`)
+
+*Uzupełnienie na podstawie materiału [Ham Radio DX — Every Major Ham Radio Band Explained](https://www.youtube.com/watch?v=jULGnZnElJY), z podanymi dokładnymi zakresami obowiązującymi w Polsce (**IARU Region 1**).*
+
+> [!NOTE]
+> W amerykańskich i australijskich materiałach na YouTube często podaje się szersze zakresy (Region 2/3 ITU, np. `40 m` do `7,3 MHz`, `2 m` do `148 MHz`, `70 cm` do `450 MHz` i wywołanie `146,520` / `446,000 MHz`). W Polsce (Region 1) pasma są nieco węższe — a `446 MHz` to nielicencjonowane krótkofalówki **PMR446**, a nie pasmo amatorskie.
+
+### Pasma `HF` (fale krótkie — zasięg regionalny i globalny przez skywave)
+
+Wszystkie poniższe pasma `HF` możesz odbierać na **Tecsun PL-330** (w trybie **`SSB`** — poniżej `10 MHz` zwykle `LSB`, powyżej `10 MHz` `USB` — lub w `CW`).
+
+| Pasmo | Zakres w Polsce (IARU R1) | Rola i przydomek | Kiedy i jak działa najlepiej |
+| :--- | :--- | :--- | :--- |
+| **`160 m`** | `1,810 – 2,000 MHz` *(podzakres od `1,800`)* | **„Top Band”** | Pasmo **nocne** (zwłaszcza zimą). Wymaga ogromnych anten i ma dużo szumów atmosferycznych; zasięg regionalny i nocne DX. |
+| **`80 m`** | `3,500 – 3,800 MHz` *(w USA do `4,0 MHz`)* | **Wół roboczy łączności regionalnych** | W dzień pochłaniane przez warstwę D; wieczorem i **nocą** świetne do rozmów krajowych/europejskich (*ragchewing*, sieci kryzysowe). Latem sporo trzasków od burz. |
+| **`40 m`** | `7,000 – 7,200 MHz` *(w USA do `7,3 MHz`)* | **Najbardziej niezawodne pasmo 24/7** | W dzień dobrze niesie regionalnie (m.in. `NVIS`), a **nocą** otwiera się na dalekie DX międzykontynentalne. Prawie zawsze „żyje”. |
+| **`30 m`** | `10,100 – 10,150 MHz` | **Pasmo WARC (bez głosu)** | Wąskie pasmo **wyłącznie na telegrafię (`CW`) i emisje cyfrowe** (np. `FT8`, `RTTY`) — brak rozmów głosowych (`SSB`). Świetne do cichego, globalnego DX cyfrowego. |
+| **`20 m`** | `14,000 – 14,350 MHz` | **„Król DX” (*The King of DX*)** | Główne międzynarodowe pasmo **dzienne** na łączności międzykontynentalne (w szczycie cyklu słonecznego otwarte nawet niemal całą dobę). |
+| **`17 m`** | `18,068 – 18,168 MHz` | **Spokojniejsza alternatywa dla `20 m`** | Pasmo WARC (bez dużych zawodów głosowych). Świetne do dziennego DX, gdy `20 m` jest zatłoczone lub zmienia się propagacja. |
+| **`15 m`** | `21,000 – 21,450 MHz` | **Pasmo wysokiego cyklu słonecznego** | Mocno zależne od aktywności Słońca — przy wysokim `SFI` daje znakomite dzienne łączności na cały świat. |
+| **`12 m`** | `24,890 – 24,990 MHz` | **Górne pasmo WARC** | Zachowuje się podobnie jak `15 m` i `10 m` — ożywa w dzień przy wysokiej aktywności słonecznej, z mniejszym tłokiem niż na głównych pasmach. |
+| **`10 m`** | `28,000 – 29,700 MHz` | **Pomost między `HF` a `VHF`** | Najwyższe pasmo `HF`. W minimum słonecznym bywa zupełnie głuche, ale w szczycie cyklu słonecznego pozwala na globalne DX nawet z małą mocą (`QRP`) lub z auta (mieści też segment `FM` na górze pasma). |
+
+### Pasma `VHF` i `UHF` (łączność lokalna, linia wzroku i przemienniki)
+
+Te pasma przebijają jonosferę (nie odbiera ich zwykły odbiornik HF jak Tecsun PL-330 — wymagają radia `VHF`/`UHF` lub skanera/SDR).
+
+| Pasmo | Zakres w Polsce (IARU R1) | Rola i przydomek | Charakterystyka |
+| :--- | :--- | :--- | :--- |
+| **`6 m`** | `50,000 – 52,000 MHz` *(w USA/AU do `54 MHz`)* | **„The Magic Band”** | Na granicy `HF`/`VHF`. Zazwyczaj ciche i lokalne jak `VHF`, ale podczas letnich zjawisk ***Sporadic-E*** nagle otwiera się na łączności krajowe i międzynarodowe nawet przy małej mocy. |
+| **`2 m`** | `144,000 – 146,000 MHz` *(w USA do `148 MHz`)* | **Główne pasmo lokalne `VHF`** | Najpopularniejsze pasmo do łączności lokalnych, ręczniaków, aut i sieci **przemienników** (na wzgórzach/wieżach). W Polsce główne wywołanie `FM` to `145,500 MHz` (w filmie podano amerykańskie `146,520 MHz`). |
+| **`70 cm`** | `430,000 – 440,000 MHz` *(w USA `420–450 MHz`)* | **Miejskie pasmo `UHF`** | Krótsze anteny niż na `2 m`; gorzej przebija się przez gęsty las, ale **znacznie lepiej przenika przez beton i zabudowę miejską**. Popularne do przemienników oraz cyfrowego głosu (**DMR**, D-STAR, Fusion). |
