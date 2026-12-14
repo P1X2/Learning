@@ -7,7 +7,8 @@ tags:
   - resonance
   - polarization
   - swr
-updated: 2026-12-10
+  - balun
+updated: 2026-12-14
 ---
 
 # Podstawy teorii anten
@@ -99,3 +100,30 @@ Aby energia przeszła sprawnie między radiem, kablem koncentrycznym a anteną, 
 * **Co to jest:** sytuacja, w której do układu wejściowego lub DSP wpada z anteny zbyt silny sygnał naraz i przekracza górny zakres układu.
 * **Objawy:** „duchy” silnych stacji (np. przebijający FM lub `225 kHz`) na innych częstotliwościach (intermodulacja), „oślepienie” przez układ **`AGC`** (słabe stacje DX znikają, bo silny sygnał skręca czułość radia w dół) oraz charczenie dźwięku.
 * **W praktyce na małym radiu DSP:** do przenośnego odbiornika (jak Tecsun PL-330) lepiej używać krótkiego drutu (**`3–8 m`** na `SW`) niż `20–30 m` przewodu w mieście, bo krótszy drut rzadziej przesterowuje czułe wejście.
+
+---
+
+## 8. Balun, UnUn i popularne konstrukcje (`EFHW`, `Random Wire`, `Magnetic Loop`)
+
+* **Balun (*Balanced-to-Unbalanced*):** łączy antenę symetryczną (np. dipol $\lambda/2$) z niesymetrycznym kablem koncentrycznym.
+  * Wersja **`1:1`** (dławik prądów współbieżnych / *choke balun*) blokuje spływanie zakłóceń z mieszkania po zewnętrznej stronie oplotu koncentryka (*common-mode noise*).
+* **UnUn (*Unbalanced-to-Unbalanced*):** dopasowuje impedancję w konstrukcjach niesymetrycznych zasilanych z końca:
+  * **`EFHW` (*End-Fed Half Wave*):** drut o długości $\lambda/2$ zasilany z końca — ponieważ na końcu każdej wielokrotności połówki fali impedancja wynosi ok. `2500–3500 Ω`, stosuje się transformator **`49:1`** lub **`64:1`**.
+  * **`Random Wire` (*End-Fed Random Wire*):** drut o długości niebędącej wielokrotnością $\lambda/2$ — przy nadawaniu używa się transformatora **`9:1`** i skrzynki antenowej; przy samym **odbiorze (`RX`)** na małym radiu można go podpiąć bezpośrednio, pamiętając o stratach niedopasowania na części pasm.
+* **Pętla magnetyczna (*Magnetic Loop* / `MLA`, np. `YouLoop`):** zwarta pętla czuła głównie na składową magnetyczną ($H$) fali — świetnie wycina lokalne zakłócenia elektryczne (zasilacze, LED-y), ale pętla strojona kondensatorem wymaga ciągłego dostrajania, a pasywna pętla szerokopasmowa (np. `YouLoop`) daje słabszy sygnał na małych radiach bez przedwzmacniacza.
+
+---
+
+## 9. Antena elektrycznie krótka ($< \lambda/10$) vs prawdziwy `Long Wire` ($> 1\lambda$)
+
+![Długość anteny względem fali: krótka, rezonansowa i Long Wire](../resources/antenna-lengths-comparison.svg)
+
+### Antena elektrycznie krótka ($< \lambda/10$, np. teleskop `49 cm` na `7 MHz`)
+* **Niska rezystancja promieniowania:** na krótkim odcinku pole elektromagnetyczne ma niemal tę samą wartość wzdłuż całego pręcika, więc rezystancja promieniowania spada do ułamków oma (`~0,01 Ω`) — antena zbiera ułamek energii pełnego dipola.
+* **Charakter pojemnościowy:** za krótki drut zachowuje się jak mały kondensator i tym silniej blokuje sygnał, im niższa jest częstotliwość (stąd słaby odbiór `LW` z samego teleskopu po przełączeniu na `CH-5` / `CH-S`).
+* **Jak to w ogóle działa w `RX`?** Na falach krótkich i średnich naturalny szum atmosferyczny jest tak wysoki, że krótka antena osłabia *zarówno* sygnał stacji, jak i szum tła w podobnym stopniu — dopóki sygnał jest silniejszy od własnego szumu elektroniki odbiornika, **`SNR` pozostaje taki sam**, a resztę nadrabia wysokoomowy bufor wejściowy i wzmacniacz radia. *(Przy nadawaniu `TX` byłaby to katastrofa — większość mocy poszłaby w ciepło.)*
+
+### Antena dłuższa niż fala ($> 1\lambda$ — prawdziwy `Long Wire`)
+* **Rozbicie wiązki na „listki”:** gdy drut ma długość $1\lambda$, $2\lambda$ lub więcej (np. `15 m` drutu w paśmie `10 m` / `28 MHz`, gdzie $\lambda \approx 10{,}7\text{ m}$), fala prądu na drucie tworzy naprzemienne strefy wzmocnień i wygaszeń. Antena zaczyna działać **kierunkowo** — główne listki pochylają się do przodu (pod kątem ok. `30–45°` względem osi drutu), a między nimi powstają martwe strefy.
+* **Kolejne rezonanse (harmoniczne):** drut rezonuje dla każdej wielokrotności połówki fali ($\lambda/2$, $1\lambda$, $1{,}5\lambda$, $2\lambda$...). Uwaga: **na końcu drutu każda z tych wielokrotności ma wysoką impedancję** (kilka `kΩ`); parzystość vs nieparzystość ma znaczenie dopiero przy zasilaniu *w środku* anteny.
+* **Wniosek praktyczny (`RX`):** przy samym odbiorze w terenie drut `10–15 m` jest świetnym kompromisem na wiele pasm, natomiast w mieście długość należy ograniczyć do ok. **`5–6 m`**, żeby nie zbierać zakłóceń z budynku i nie przesterować radia.

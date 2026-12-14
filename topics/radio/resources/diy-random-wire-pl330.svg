@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" width="860" height="290" font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+  <rect x="1" y="1" width="858" height="288" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="18" y="28" font-size="16" font-weight="700" fill="#0f172a">Modułowy Random Wire do Tecsun PL-330 (bez lutownicy)</text>
+  <rect x="18" y="42" width="310" height="230" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="32" y="66" font-size="13" font-weight="600" fill="#0f172a">Wtyk 3,5 mm (mono TS / stereo TRS)</text>
+
+  <rect x="342" y="42" width="500" height="230" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="356" y="66" font-size="13" font-weight="600" fill="#0f172a">Układ modułowy: 5 m (miasto) + 5 m + 5 m (teren)</text>
+
+  <rect x="45" y="130" width="54" height="32" rx="4" fill="#334155"/>
+  <rect x="99" y="137" width="36" height="18" fill="#94a3b8"/>
+  <rect x="135" y="137" width="4" height="18" fill="#0f172a"/>
+  <rect x="139" y="137" width="22" height="18" fill="#cbd5e1"/>
+  <rect x="161" y="137" width="4" height="18" fill="#0f172a"/>
+  <polygon points="165,137 186,141 186,151 165,155" fill="#eab308"/>
+  <line x1="176" y1="136" x2="176" y2="96" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="176" y="88" font-size="12" font-weight="700" text-anchor="middle" fill="#2563eb">Tip = Antena</text>
+  <line x1="150" y1="158" x2="188" y2="196" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="192" y="210" font-size="12" text-anchor="middle" fill="#64748b">Ring: pusty (TRS)</text>
+  <line x1="117" y1="158" x2="92" y2="196" stroke="#059669" stroke-width="1.8"/>
+  <text x="84" y="210" font-size="12" font-weight="600" text-anchor="middle" fill="#059669">Sleeve = Masa</text>
+  <text x="34" y="254" font-size="12" fill="#475569">Opcja do masy: przeciwwaga 3–4 m (luzem na ziemi)</text>
+  <rect x="360" y="112" width="76" height="58" rx="6" fill="#e2e8f0" stroke="#64748b"/>
+  <text x="398" y="138" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">PL-330</text>
+  <text x="398" y="155" font-size="12" text-anchor="middle" fill="#475569">3,5 mm</text>
+  <polyline fill="none" stroke="#059669" stroke-width="2" stroke-dasharray="4,3" points="398,170 398,218 510,218"/>
+  <text x="408" y="236" font-size="12" font-weight="600" fill="#059669">Przeciwwaga 3–4 m (opcjonalnie na MW/SW)</text>
+  <line x1="436" y1="130" x2="551" y2="130" stroke="#2563eb" stroke-width="3"/>
+  <text x="493" y="118" font-size="12" font-weight="700" text-anchor="middle" fill="#2563eb">Moduł 1: 5 m</text>
+  <text x="493" y="150" font-size="12" text-anchor="middle" fill="#475569">(wystarczy w bloku)</text>
+  <rect x="551" y="121" width="22" height="18" rx="3" fill="#f97316"/>
+  <text x="562" y="102" font-size="12" font-weight="600" text-anchor="middle" fill="#c2410c">WAGO</text>
+  <line x1="573" y1="130" x2="673" y2="130" stroke="#d97706" stroke-width="3" stroke-dasharray="6,3"/>
+  <text x="623" y="118" font-size="12" font-weight="600" text-anchor="middle" fill="#d97706">+5 m</text>
+  <rect x="673" y="121" width="22" height="18" rx="3" fill="#f97316"/>
+  <text x="684" y="102" font-size="12" font-weight="600" text-anchor="middle" fill="#c2410c">WAGO</text>
+  <line x1="695" y1="130" x2="785" y2="130" stroke="#d97706" stroke-width="3" stroke-dasharray="6,3"/>
+  <text x="740" y="118" font-size="12" font-weight="600" text-anchor="middle" fill="#d97706">+5 m</text>
+  <text x="683" y="150" font-size="12" text-anchor="middle" fill="#475569">(dopinane w terenie → 10–15 m)</text>
+  <circle cx="785" cy="130" r="5" fill="#0f172a"/>
+  <text x="767" y="172" font-size="12" text-anchor="middle" fill="#475569">pętelka + sznurek</text>
+  <text x="360" y="258" font-size="12" fill="#475569">Miasto (5G/EMI): 5–6 m za okno · Las/działka: 10–15 m wysoko na gałąź</text>
+</svg>

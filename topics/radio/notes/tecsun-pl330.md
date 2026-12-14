@@ -6,7 +6,7 @@ tags:
   - tecsun
   - pl-330
   - guide
-updated: 2026-12-10
+updated: 2026-12-14
 ---
 
 # Tecsun PL-330 — przewodnik krok po kroku
@@ -38,9 +38,13 @@ Najważniejsze opcje ustawia się na **wyłączonym radiu** (gdy na ekranie wida
 * **`POWER`:** włączanie / wyłączanie.
 * **Pokrętła po prawej:** górne **`TUNING`** (strojenie / przegląd pamięci), dolne **`VOLUME`** (głośność).
 * **Pasma i używana antena:**
-  * **`FM / ST.`:** pasmo VHF `87,5–108 MHz` — rozsuń teleskop; krótkie kliknięcie przełącza Mono/Stereo (stereo działa na słuchawkach).
-  * **`MW / LW`:** fale średnie i długie — teleskop złożony (domyślny tryb **`CH-A`** korzysta z wewnętrznej anteny ferrytowej; przytrzymanie **`3`** na włączonym radiu w `LW`/`MW` przełącza na **`CH-5`**, czyli teleskop i gniazdo `3,5 mm`).
-  * **`<` i `>`:** przeskakiwanie między **pasmami metrowymi** na falach krótkich (`SW`: `1,7–30 MHz`, rozsuń teleskop) — czyli wycinkami wydzielonymi dla rozgłośni i krótkofalowców (np. `49 m`, `41 m`, `31 m`, `25 m`, `19 m`, `16 m`).
+  * **`FM / ST.`:** pasmo VHF `87,5–108 MHz` — rozsuń teleskop (`~49 cm` po rozłożeniu, `~10,3 cm` złożony); krótkie kliknięcie przełącza Mono/Stereo (stereo działa na słuchawkach).
+  * **`MW / LW`:** fale średnie i długie — teleskop złożony (domyślny tryb **`CH-A`** korzysta z wewnętrznej anteny ferrytowej; przytrzymanie **`3`** na włączonym radiu w `LW`/`MW` przełącza na **`CH-5`** — na ekranie LCD wygląda identycznie jak **`CH-S`** — czyli teleskop i gniazdo `3,5 mm`).
+  * **`<` i `>`:** przeskakiwanie między **pasmami metrowymi** na falach krótkich (`SW`: `1,7–30 MHz`, rozsuń teleskop). W trybie `AM` przeskakuje pasma rozgłośniowe (`49 m`, `41 m`, `31 m`...), a w `SSB` pasma krótkofalarskie (`80 m`, `40 m`, `20 m`...).
+* **Gniazdo anteny zewnętrznej (`3,5 mm`) i BHP:**
+  * Pinout wtyku: **`Tip`** = żyła sygnałowa anteny, **`Sleeve`** = masa (wtyk stereo `TRS`: **`Ring`** zostawić niepodłączony; najbezpieczniejszy wtyk mono `TS`).
+  * **Przed burzą** i gdy nie używasz radia, **wypinaj zewnętrzną antenę** (ochrona wejścia DSP przed ładunkami elektrostatycznymi).
+  * Praktyczne konstrukcje DIY pod PL-330: [Lab — Anteny DIY do Tecsun PL-330](../labs/diy-antennas-pl330/README.md).
 
 ### `VF` vs `VM` (przycisk `VF / VM`)
 * **`VF` (*View Frequency*, odpowiednik `VFO`):** tryb ręcznego strojenia częstotliwości.
