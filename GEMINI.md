@@ -55,6 +55,11 @@ Learning/
   * **Jeden temat quizu = jeden plik** w `quizzes/` — quizy przeprowadza się dwufazowo w **Antigravity**:
     1. **Faza 1 (utrwalanie):** interaktywny quiz HTML (`Generative UI` — radio/checkboxy, natychmiastowy feedback i wynik).
     2. **Faza 2 (szlif pod rozmowę):** tryb otwarty na czacie (pytanie po pytaniu bez podpowiedzi A/B/C/D).
+  * **Twarda zasada numeracji (od najprostszych do najtrudniejszych):** w każdym podkatalogu `topics/computer-science/<domain>/` pliki w `notes/`, `exercises/` i `quizzes/` **zawsze** mają zsynchronizowane numeryczne prefiksy wskazujące kolejność nauki i powiązanie między plikami:
+    * `notes/`: `NN-<slug>.md` (np. `01-big-o-complexity.md`, `02-arrays-and-hashing.md`).
+    * `exercises/`: numer odpowiadający notatce — `NN-<slug>.md`; gdy jedna notatka ma kilka zadań: `NNa-`, `NNb-` (np. `02a-valid-anagram.md`, `02b-two-sum.md`); gdy zadanie łączy zakres notatek: `NN-MM-<slug>.md` (np. `04-06-parallel-aggregator-completable-vs-coroutines.md`).
+    * `quizzes/`: dokładny zakres numerów notatek, które quiz obejmuje — `NN-MM-quiz-<slug>.md` (lub `NN-quiz-<slug>.md` dla jednej notatki).
+    * **Przy dodawaniu, usuwaniu lub przenoszeniu plików** trzeba bezwzględnie utrzymać zgodność numerów między `notes/`, `exercises/`, `quizzes/`, `roadmap.md` i `README.md` oraz zaktualizować wszystkie linki.
   * **Postęp:** każda dziedzina ma `roadmap.md`, w którym odhaczamy postępy.
 
 ---
