@@ -12,7 +12,7 @@
 - [ ] Zaliczyć w czacie Antigravity: [`quiz-sql-postgres-jpa.md`](quizzes/quiz-sql-postgres-jpa.md).
 
 ## Etap 2: CAP, MongoDB, Cassandra i Redis (Miesiąc 3)
-- [ ] Przeczytać: [CAP i PACELC](notes/cap-and-pacelc-theorem.md), [MongoDB](notes/mongodb-document-db.md), [Apache Cassandra](notes/apache-cassandra.md), [Redis](notes/redis-in-memory.md).
+- [ ] Przeczytać: [CAP i PACELC](notes/cap-and-pacelc-theorem.md), [MongoDB](notes/mongodb-document-db.md), [Apache Cassandra](notes/apache-cassandra.md), [Redis](notes/redis-in-memory.md), [Chmurowe NoSQL: Cosmos DB / Firestore / DynamoDB](notes/cloud-nosql-cosmosdb-and-dynamodb.md).
 - [ ] Wykonać: [03 Modelowanie Cassandra/MongoDB](exercises/03-cassandra-and-mongo-data-modeling.md) oraz [04 Cache-Aside z Redisem](exercises/04-redis-cache-aside-service.md).
 
 ## Etap 3: BigQuery, OLAP i wybór bazy (Miesiąc 3)

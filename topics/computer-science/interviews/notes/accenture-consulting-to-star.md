@@ -56,8 +56,9 @@ Przygotuj w Miesiącu 4 po jednej konkretnej historii dla każdego punktu. Każd
 
 ---
 
-## Negocjacje i widełki (Miesiąc 5–6)
+## Negocjacje, angielski i widełki (Miesiąc 5–6)
 
+* **Trening angielskiego na czacie (bez osobnego folderu):** równolegle do nauki technicznej rób sobie w Gemini/Antigravity krótkie 10-minutowe sesje wyłącznie po angielsku — np. *„Let's switch to English for 10 minutes: ask me 3 follow-up questions about Kafka Outbox Pattern or my STAR story #1 and correct only unnatural phrasing / technical inaccuracies”*.
 * Zawsze sprawdź aktualne przedziały na JustJoinIT / NoFluffJobs dla danej formy umowy (UoP vs B2B) i poziomu (Mid vs Senior).
 * Na screeningu podawaj przemyślany przedział oparty o zakres odpowiedzialności (*„Depending on the scope and contract type, I'm targeting X–Y...”*).
 * Najlepszą pozycję negocjacyjną buduje się przez **równoległe procesy** w Miesiącu 6.

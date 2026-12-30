@@ -15,6 +15,7 @@ Dobre praktyki projektowania kodu w **Javie i Kotlinie** — każda zasada **SOL
   5. [SOLID — D: Dependency Inversion Principle (DIP)](notes/solid-dependency-inversion.md)
   6. [Wzorce projektowe na backendzie (Strategy, Factory, Decorator, Proxy, Builder)](notes/design-patterns-in-backend.md)
   7. [Piramida testów, Mock vs Stub vs Fake i TDD](notes/testing-pyramid-and-tdd.md)
+  8. [Projektowanie REST API, OpenAPI i Paginacja Kursorowa](notes/api-design-rest-openapi-pagination.md)
 * **Zadania praktyczne (`exercises/`):**
   * [01. Refaktoryzacja „God Service” pod SRP i OCP](exercises/01-refactor-god-service-srp-ocp.md)
   * [02. Procesor płatności oparty o wzorzec Strategy i DIP](exercises/02-strategy-payment-processor.md)

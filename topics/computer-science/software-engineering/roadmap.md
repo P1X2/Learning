@@ -13,9 +13,10 @@
 - [ ] [I — Interface Segregation Principle](notes/solid-interface-segregation.md)
 - [ ] [D — Dependency Inversion Principle](notes/solid-dependency-inversion.md)
 
-## Etap 2: Wzorce projektowe i Testowanie (Miesiąc 2)
+## Etap 2: Wzorce projektowe, REST API i Testowanie (Miesiąc 2)
 - [ ] [Wzorce projektowe na backendzie](notes/design-patterns-in-backend.md)
 - [ ] [Piramida testów i TDD](notes/testing-pyramid-and-tdd.md)
+- [ ] [Projektowanie REST API, OpenAPI i Paginacja](notes/api-design-rest-openapi-pagination.md)
 
 ## Etap 3: Praktyka i Quiz (Miesiąc 2)
 - [ ] Wykonać [01. Refaktoryzacja God Service](exercises/01-refactor-god-service-srp-ocp.md).

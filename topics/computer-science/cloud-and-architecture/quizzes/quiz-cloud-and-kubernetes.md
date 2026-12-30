@@ -1,32 +1,38 @@
 ---
-title: Quiz interaktywny — Chmura (AWS/GCP), Kubernetes i Obserwowalność
+title: Quiz interaktywny — Chmura (GCP, Azure, AWS), Terraform, CI/CD i Kubernetes
 topic: computer-science
 tags:
   - quiz
   - cloud
+  - gcp
+  - azure
+  - terraform
   - kubernetes
-  - observability
 updated: 2026-12-30
 ---
 
-# Quiz: Chmura (AWS/GCP), Kubernetes i Obserwowalność
+# Quiz: Chmura (GCP / Azure / AWS), Terraform, CI/CD i Kubernetes
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika, oceń i uzupełnij braki.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj quiz HTML (radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte po jednym i oceniaj wg kryteriów.
 
 ---
 
-## Bank pytań (6 pytań)
+## Bank pytań (8 pytań)
 
-1. **[AWS vs GCP]** Wymień odpowiedniki usług w **AWS** i **GCP** dla: zarządzanych kontenerów bez K8s, obiektowego storage, managed PostgreSQL oraz kolejek Pub/Sub.
-   * *Kryteria:* ECS/Fargate ↔ Cloud Run; S3 ↔ GCS; RDS ↔ Cloud SQL; SQS/SNS ↔ Cloud Pub/Sub.
-2. **[Pre-signed URL]** Jak zoptymalizować wgrywanie plików PDF po 100 MB w chmurze, żeby nie obciążać serwerów Spring Boota?
-   * *Kryteria:* backend uwierzytelnia i generuje tymczasowy **Pre-signed URL** do S3/GCS, a klient wysyła plik bezpośrednio do storage'u.
-3. **[VPC]** Do czego służy podział na Public i Private Subnet, gdzie stoi baza danych, a do czego służy NAT Gateway?
-   * *Kryteria:* LB w Public Subnet, backend i baza w Private Subnet (brak publicznego IP); NAT Gateway pozwala podom z Private Subnet wykonywać wychodzące zapytania do internetu.
-4. **[K8s Probes]** Czym różni się **Liveness Probe** od **Readiness Probe** i dlaczego w Liveness nie wolno sprawdzać połączenia z bazą danych?
-   * *Kryteria:* Readiness wypina pod z ruchu (`Service`), Liveness restartuje kontener; chwilowy problem bazy w Liveness wywoła kaskadowy restart wszystkich podów.
-5. **[Graceful Shutdown & OOMKilled]** Jak zapobiec błędom `502` podczas wdrożenia nowej wersji na K8s oraz błędom `OOMKilled` w aplikacji JVM?
-   * *Kryteria:* `SIGTERM` + `server.shutdown=graceful` + odpowiedni `terminationGracePeriodSeconds`; na OOMKilled: zostawić zapas pamięci poza Heapem (`-XX:MaxRAMPercentage=75.0`).
-6. **[Obserwowalność]** Dlaczego średni czas odpowiedzi endpointu jest mylący, i jak łączymy logi w mikroserwisach?
-   * *Kryteria:* średnia ukrywa ogon opóźnień — mierzymy **`p95` i `p99`**; w mikroserwisach propagujemy **`traceId` (`traceparent`)** (OpenTelemetry) w logach JSON i nagłówkach.
+1. **[GCP vs Azure]** Podaj odpowiedniki w **GCP** i **Azure** dla: zarządzanego Kubernetesa, bezserwerowych kontenerów skalowanych do zera, zarządzanego PostgreSQL oraz magazynu sekretów.
+   * *Kryteria:* GKE ↔ AKS; Cloud Run ↔ Azure Container Apps; Cloud SQL ↔ Azure Database for PostgreSQL; Secret Manager ↔ Key Vault.
+2. **[Pre-signed / Signed URL / SAS]** Jak bezpiecznie obsłużyć wgrywanie 100 MB plików PDF od użytkowników w GCP lub Azure, nie obciążając aplikacji Spring Boot?
+   * *Kryteria:* backend wystawia krótkotrwały podpisany link (**Signed URL** w GCS / **SAS Token** w Azure Blob / **Pre-signed URL** w S3) i klient wysyła plik bezpośrednio do Object Storage.
+3. **[Tożsamość w Chmurze]** Jak aplikacja na GKE lub AKS powinna uwierzytelniać się do Secret Managera / Key Vaulta bez wrzucania haseł i kluczy JSON do zmiennych środowiskowych?
+   * *Kryteria:* **Workload Identity** (GCP) / **Managed Identity** (Azure Entra ID) / **IAM Role** (AWS).
+4. **[Terraform State]** Do czego służy plik `terraform.tfstate`, dlaczego trzyma się go w zdalnym buckecie (GCS/Azure Blob) z *State Lockingiem*, i czym jest *drift*?
+   * *Kryteria:* mapowanie kodu HCL na zasoby w chmurze; remote state + lock chronią przed równoczesnymi zmianami w zespole i wyciekiem sekretów do Gita; *drift* = rozjazd między stanem w konsoli zmienionym ręcznie a kodem Terraforma.
+5. **[CI/CD i Migracje DB]** Podczas wdrożenia **Rolling Update** w Kubernetesie przez chwilę działają jednocześnie stara i nowa wersja aplikacji na tej samej bazie SQL. Jak bezpiecznie zmienić nazwę kolumny w Flyway?
+   * *Kryteria:* migracja wstecznie kompatybilna (**Expand-and-Contract**): najpierw dodaj nową kolumnę, wdróż kod zapisujący/czytający nową, dopiero w kolejnym deployu usuń starą.
+6. **[K8s Probes]** Czym różni się **Liveness Probe** od **Readiness Probe** i dlaczego w Liveness nie wolno sprawdzać połączenia z bazą danych?
+   * *Kryteria:* Readiness wypina pod z `Service`, Liveness restartuje kontener; chwilowy problem bazy w Liveness wywoła kaskadowy restart wszystkich podów.
+7. **[Graceful Shutdown & OOMKilled]** Jak zapobiec błędom `502` przy wyłączaniu poda na K8s oraz błędom `OOMKilled` w kontenerze JVM?
+   * *Kryteria:* `SIGTERM` + `server.shutdown=graceful` + odpowiedni `terminationGracePeriodSeconds`; na OOMKilled: zostawić zapas poza Heapem (`-XX:MaxRAMPercentage=75.0`).
+8. **[Obserwowalność]** Dlaczego średnia latencja bywa myląca na produkcji i co w niej sprawdzamy zamiast niej?
+   * *Kryteria:* średnia ukrywa długi ogon opóźnień — mierzymy **`p95` i `p99`** oraz używamy **Distributed Tracing** (`traceId` / OpenTelemetry).

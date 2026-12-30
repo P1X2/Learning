@@ -18,6 +18,7 @@ Baza wiedzy z zakresu przechowywania danych — atomowe notatki per silnik i mec
 | **MongoDB (Dokumentowa)** | [`mongodb-document-db.md`](notes/mongodb-document-db.md) | BSON, Embedding vs Referencing, limit 16 MB, kiedy wybierać |
 | **Apache Cassandra** | [`apache-cassandra.md`](notes/apache-cassandra.md) | Masterless ring, SSTables, Partition vs Clustering Key, `QUORUM` |
 | **Redis (In-Memory)** | [`redis-in-memory.md`](notes/redis-in-memory.md) | Struktury (`ZSET`), Cache-Aside, Cache Stampede/Penetration, Eviction |
+| **Chmurowe NoSQL** | [`cloud-nosql-cosmosdb-and-dynamodb.md`](notes/cloud-nosql-cosmosdb-and-dynamodb.md) | Azure Cosmos DB (RU/s, spójność), GCP Firestore/Bigtable, AWS DynamoDB |
 | **BigQuery, OLTP vs OLAP** | [`bigquery-and-olap.md`](notes/bigquery-and-olap.md) | Składowanie kolumnowe, Partitioning/Clustering, unikanie `SELECT *`, macierz wyboru |
 
 ### Zadania praktyczne (`exercises/` — 1 zadanie = 1 plik)
