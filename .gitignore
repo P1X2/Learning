@@ -3,6 +3,7 @@
 Thumbs.db
 .vscode/
 .idea/
+~$*
 
 # Obsidian (zachowaj konfigurację vaulta, ignoruj stan lokalnego okna/cache)
 .obsidian/workspace.json
