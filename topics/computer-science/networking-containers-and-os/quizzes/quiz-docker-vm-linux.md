@@ -12,7 +12,7 @@ updated: 2026-12-30
 # Quiz: Docker, VM i Linux
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika, oceń i uzupełnij braki.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź użytkownika, oceń i uzupełnij braki.
 
 ---
 

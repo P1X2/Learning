@@ -40,7 +40,7 @@ Graf to zestaw wierzchołków ($V$) i krawędzi ($E$). Na rozmowach spotkasz dwa
 **Problem:** Masz `numCourses` kursów i pary `[a, b]` oznaczające: *„aby wziąć kurs `a`, musisz najpierw ukończyć `b`”* (`b -> a`). Czy da się ukończyć wszystkie kursy? (Czyli: **czy graf skierowany NIE ma cyklu?**)
 
 ### Algorytm Kahna (BFS po stopniach wejściowych `inDegree`):
-1. Budujemy listę sąsiedztwa `b -> a` oraz tablicę `inDegree[a]` (ile kursów wymaga `a` przed sobą).
+1. Budujemy listę sąsiedztwa `b -> a` oraz tablicę `inDegree[a]` (ile kursów trzeba ukończyć przed kursem `a`, czyli liczba jego wymagań wstępnych).
 2. Wrzucamy do kolejki wszystkie kursy z `inDegree == 0` (nie mają wymagań wstępnych — możemy je zrobić od razu).
 3. Wyjmujemy kurs `curr` z kolejki (`completed++`), zmniejszamy `inDegree[next]--` dla każdego sąsiada. Gdy `inDegree[next]` spadnie do `0`, wrzucamy go do kolejki.
 4. Jeśli `completed == numCourses` → brak cyklu (`true`). Jeśli w kolejce zabrakło kursów, a `completed < numCourses` → reszta tkwi w cyklu (`false`)!

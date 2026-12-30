@@ -11,7 +11,7 @@ updated: 2026-12-30
 # Quiz: Złożoność Big-O i Podstawowe Struktury Danych
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika, oceń ją i wyjaśnij braki przed przejściem do następnego pytania.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź użytkownika, oceń ją i wyjaśnij braki przed przejściem do następnego pytania.
 
 ---
 
@@ -24,7 +24,7 @@ updated: 2026-12-30
 3. **[ArrayList vs LinkedList]** Dlaczego w praktyce `ArrayList` prawie zawsze wygrywa z `LinkedList`, nawet przy przeglądaniu dużych list?
    * *Kryteria:* ciągły blok RAM i *CPU cache locality* vs *pointer chasing* + narzut pamięciowy węzłów `Node`; ponadto dojście do $k$-tego elementu w `LinkedList` to i tak $O(n)$.
 4. **[HashMap pod spodem]** Jak `HashMap` w Javie radzi sobie z kolizjami, i kiedy lista w buckecie zamienia się w drzewo?
-   * *Kryteria:* `hashCode()` → bucket; kolizje w liście wiązanej → od 8 elementów (i `capacity >= 64`) drzewo czerwono-czarne ($O(n) \to O(\log n)$).
+   * *Kryteria:* `hashCode()` → bucket; kolizje w liście wiązanej → powyżej 8 elementów (przy wstawieniu **9. elementu** do bucketu i `capacity >= 64`) drzewo czerwono-czarne ($O(n) \to O(\log n)$).
 5. **[Stack / Queue]** Dlaczego na rozmowach w Javie używamy `ArrayDeque` zamiast `java.util.Stack`?
    * *Kryteria:* `Stack` dziedziczy po `Vector` (zbędne `synchronized` na każdej operacji) i jest przestarzały; `ArrayDeque` jest oparty na tablicy cyklicznej bez locków.
 6. **[Heap]** Jak znaleźć **10 największych** liczb w strumieniu miliona elementów — użyjesz Min-Heap czy Max-Heap o rozmiarze 10? Wyjaśnij dlaczego.

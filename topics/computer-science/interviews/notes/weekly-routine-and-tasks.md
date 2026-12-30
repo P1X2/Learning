@@ -34,7 +34,7 @@ Przy pełnoetatowej pracy w Accenture najważniejsza jest **powtarzalność mał
 - [ ] Ustawić rotację języków do zadań DSA (**Kotlin + Java** jako główne, **Python** co ~4–5 zadań) i przejść [Big-O](../../algorithms-and-data-structures/notes/big-o-complexity.md) oraz [Tablice i Hashing](../../algorithms-and-data-structures/notes/arrays-and-hashing.md).
 - [ ] Zaliczyć zadania `01`–`06` z [`algorithms-and-data-structures/exercises/`](../../algorithms-and-data-structures/README.md) oraz quiz [`quiz-big-o-and-data-structures.md`](../../algorithms-and-data-structures/quizzes/quiz-big-o-and-data-structures.md).
 - [ ] Przerobić cały dział [`networking-containers-and-os/`](../../networking-containers-and-os/README.md) (notatki + ćwiczenia + oba quizy).
-- [ ] Przerobić notatki JVM i Javy z [`java-kotlin-spring/`](../../java-kotlin-spring/README.md) + zadanie [`01-thread-safe-rate-limiter.md`](../../java-kotlin-spring/exercises/01-thread-safe-rate-limiter.md).
+- [ ] Przerobić notatki JVM i Javy z [`java-kotlin-spring/`](../../java-kotlin-spring/README.md) + zadanie [`01-thread-safe-rate-limiter.md`](../../java-kotlin-spring/exercises/01-thread-safe-rate-limiter.md) + quiz [`quiz-jvm-and-concurrency.md`](../../java-kotlin-spring/quizzes/quiz-jvm-and-concurrency.md).
 
 ### Miesiąc 2 (Luty): Kotlin, Reaktywność, Spring, SOLID + Drzewa/Binary Search
 - [ ] Przerobić pozostałe notatki i zadania z [`java-kotlin-spring/`](../../java-kotlin-spring/README.md) oraz zaliczyć quizy [`quiz-kotlin-and-reactive.md`](../../java-kotlin-spring/quizzes/quiz-kotlin-and-reactive.md) i [`quiz-spring-internals.md`](../../java-kotlin-spring/quizzes/quiz-spring-internals.md).
@@ -45,12 +45,12 @@ Przy pełnoetatowej pracy w Accenture najważniejsza jest **powtarzalność mał
 - [ ] Przerobić cały dział [`databases/`](../../databases/README.md) (Postgres, JPA, CAP, MongoDB, Cassandra, Redis, BigQuery) + zadania `01`–`04` i oba quizy.
 - [ ] W DSA opanować Heap / PriorityQueue, Backtracking i Tries — łącznie ~50 zadań.
 
-### Miesiąc 4 (Kwiecień): Chmura, Kafka, K8s, System Design + CV & STAR
-- [ ] Przerobić cały dział [`cloud-and-architecture/`](../../cloud-and-architecture/README.md) + zadania `01`–`03` i oba quizy.
+### Miesiąc 4 (Kwiecień): Chmura, Messaging, Terraform, K8s, System Design + CV & STAR
+- [ ] Przerobić cały dział [`cloud-and-architecture/`](../../cloud-and-architecture/README.md) (GCP/Azure + AWS, Terraform, CI/CD, Kafka/RabbitMQ/Redis/PubSub/Service Bus, K8s) + zadania `01`–`05` i 3 quizy.
 - [ ] Przećwiczyć 5–6 case'ów z [`system-design-guide.md`](system-design-guide.md) z zegarkiem w ręku (45 min).
 - [ ] W DSA domknąć Grafy, Intervals i 1D DP (~65 zadań) + quiz [`quiz-leetcode-patterns.md`](../../algorithms-and-data-structures/quizzes/quiz-leetcode-patterns.md).
 - [ ] Spisać **7 historii STAR po angielsku** i przygotować **nowe CV** wg [`accenture-consulting-to-star.md`](accenture-consulting-to-star.md).
-- [ ] Przygotować listę **15–20 firm**: 6–8 firm Tier 2 (rozgrzewka) + 8–12 firm Tier 1 (cel główny).
+- [ ] Przygotować listę **15–20 firm**: 5–6 firm Tier 2 (rozgrzewka) + 8–12 firm Tier 1 (cel główny).
 
 ### Miesiąc 5 (Maj): Mock Interviews + Runda Rozgrzewkowa
 - [ ] Zrobić **2–3 mock interviews** (w tym sesje mockowe na głos / z Antigravity).

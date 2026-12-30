@@ -18,7 +18,7 @@ GCP jest wyjątkowo popularne w nowoczesnych scale-upach, AdTechu, e-commerce i 
 ## 1. Mapa głównych usług GCP
 
 * **Obliczenia (Compute):**
-  * **Cloud Run:** w pełni zarządzane uruchamianie bezstanowych kontenerów (Docker). Automatycznie skaluje pody od **0 do N** pod ruch HTTP — idealne dla lekkich mikroserwisów i webhooków (uwaga na czas startu JVM przy skali od 0 — pomaga min-instances=1 lub GraalVM Native).
+  * **Cloud Run:** w pełni zarządzane uruchamianie bezstanowych kontenerów (Docker). Automatycznie skaluje **instancje kontenerów** od **0 do N** pod ruch HTTP — idealne dla lekkich mikroserwisów i webhooków (uwaga na czas startu JVM przy skali od 0 — pomaga `min-instances=1` lub GraalVM Native).
   * **GKE (Google Kubernetes Engine):** wzorcowy zarządzany Kubernetes (tryb *Standard* lub w pełni bezobsługowy *Autopilot*).
   * **Cloud Run functions:** lekkie funkcje zdarzeniowe (FaaS).
 * **Dane i Storage:**

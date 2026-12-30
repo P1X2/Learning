@@ -51,7 +51,7 @@ Przygotuj w Miesiącu 4 po jednej konkretnej historii dla każdego punktu. Każd
 * **Zasada „Akcja + Kontekst + Efekt”** zamiast listy obowiązków:
   * *Słabo:* `Responsible for developing microservices in Java and Spring Boot.`
   * *Dobrze:* `Built and maintained Kotlin/Spring Boot services processing X req/s; eliminated N+1 queries and introduced Redis caching, cutting p95 latency by ~40%.` *(podawaj tylko liczby, które faktycznie znasz i potrafisz obronić)*.
-* **Słowa kluczowe ATS:** `Java 17/21`, `Kotlin`, `Coroutines`, `Spring Boot`, `PostgreSQL`, `Apache Kafka`, `Docker`, `Kubernetes`, `AWS/GCP`, `Testcontainers`, `REST/gRPC`.
+* **Słowa kluczowe ATS:** `Java 17/21`, `Kotlin`, `Coroutines`, `Spring Boot`, `PostgreSQL`, `Apache Kafka`, `RabbitMQ`, `Redis`, `Docker`, `Kubernetes`, `GCP`, `Azure`, `Terraform`, `Testcontainers`, `REST/gRPC`.
 * **Nagłówek:** `Backend Software Engineer (Java / Kotlin)` zamiast wpisywania sztywnego `Junior/Mid`.
 
 ---

@@ -12,7 +12,7 @@ updated: 2026-12-30
 # Quiz: Kotlin, Coroutines i Imperatywne vs Reaktywne
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź, oceń i pogłęb jeśli trzeba.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź, oceń i pogłęb jeśli trzeba.
 
 ---
 

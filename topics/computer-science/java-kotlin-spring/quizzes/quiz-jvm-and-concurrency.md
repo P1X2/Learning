@@ -12,13 +12,13 @@ updated: 2026-12-30
 # Quiz: JVM, Kolekcje i Concurrency
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika, oceń ją wg kryteriów i wyjaśnij szczegóły zanim przejdziesz do następnego pytania.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź użytkownika, oceń ją wg kryteriów i wyjaśnij szczegóły zanim przejdziesz do następnego pytania.
 
 ---
 
 ## Bank pytań (7 pytań)
 
-1. **[Pamięć JVM]** Gdzie trafiają: `int x = 5`, obiekt `new Order()`, oraz definicja/bajtkod klasy `Order`? Dlaczego w Kubernetesie aplikacja z `-Xmx1024m` i limitem kontenera `1Gi` może dostać `OOMKilled`?
+1. **[Pamięć JVM]** Gdzie trafiają: **zmienna lokalna** `int x = 5`, obiekt `new Order()`, oraz definicja/bajtkod klasy `Order`? Dlaczego w Kubernetesie aplikacja z `-Xmx1024m` i limitem kontenera `1Gi` może dostać `OOMKilled`?
    * *Kryteria:* Stack vs Heap vs Metaspace; pamięć poza Heapem (Metaspace, stosy wątków, Direct ByteBuffers, Code Cache JIT).
 2. **[Wycieki pamięci]** Jak może powstać wyciek pamięci w Javie, skoro działa Garbage Collector? Podaj 2 konkretne przykłady z backendu.
    * *Kryteria:* żywa referencja z GC Roots; np. nieczyszczone `ThreadLocal` w puli wątków, statyczne cache bez TTL/limitu, niezamknięte zasoby/listenery.

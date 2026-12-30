@@ -26,13 +26,14 @@ updated: 2026-12-30
 
 ---
 
-## 2. Test Doubles: Mock vs Stub vs Fake vs Spy (pytanie na rozmowach!)
+## 2. Test Doubles: Dummy, Stub, Mock, Spy i Fake (pytanie na rozmowach!)
 
 | Typ | Co robi? | Kiedy używać? |
 | :--- | :--- | :--- |
 | **Dummy** | Pusty obiekt przekazywany tylko po to, by skompilował się podpis metody | Gdy parametr jest wymagany, ale nieużywany w teście |
 | **Stub** | Zwraca **zahardkodowane dane** na zadane wywołanie (`when(repo.find(1)).thenReturn(user)`) | Gdy interesuje Cię **stan / wynik** zwracany przez testowaną klasę |
 | **Mock** | Dodatkowo **weryfikuje interakcje** (`verify(notifier, times(1)).send(...)`) | Gdy skutkiem ubocznym jest np. wysłanie maila / zdarzenia i chcesz sprawdzić, że zostało wywołane dokładnie raz |
+| **Spy** | Opakowuje **prawdziwy obiekt** — domyślnie wykonuje realne metody, ale rejestruje wywołania i pozwala nadpisać wybrane (`Mockito.spy` / `spyk` w MockK) | Gdy chcesz zweryfikować wywołanie na realnej implementacji lub podmienić tylko 1 metodę (stosuj ostrożnie!) |
 | **Fake** | Działająca, uproszczona implementacja (np. `InMemoryOrderRepository` oparty na `ConcurrentHashMap`) | **Bardzo niedoceniane i świetne!** Mniej kruche niż setki `when(...).thenReturn(...)` przy refaktoryzacji |
 
 ---

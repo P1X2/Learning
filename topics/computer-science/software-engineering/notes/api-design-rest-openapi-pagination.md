@@ -15,12 +15,12 @@ updated: 2026-12-30
 
 ## 1. Dobre praktyki projektowania endpointów
 
-* **Rzeczowniki zamiast czasowników:** `POST /orders`, `GET /orders/{id}`, `POST /orders/{id}/cancel` (zamiast `/createOrder`, `/getOrderById`).
+* **Rzeczowniki zamiast czasowników:** `POST /orders`, `GET /orders/{id}`, `DELETE /orders/{id}` lub `POST /orders/{id}/cancellations` (zamiast `/createOrder`, `/getOrderById`; dla jawnych akcji zmiany stanu spotyka się pragmatyczny wyjątek w stylu `POST /orders/{id}/cancel`).
 * **Wersjonowanie API:** najczęściej w ścieżce (`/api/v1/orders`) — proste i widoczne w logach/routingu — lub w nagłówku `Accept`. Unikaj łamania kompatybilności wstecznej (dodawanie opcjonalnych pól w JSON jest bezpieczne; zmiana nazwy pola lub typu już nie).
 * **OpenAPI / Swagger (Code-first vs Contract-first):**
   * *Code-first* (Springdoc): adnotacje w kodzie generują specyfikację YAML.
   * *Contract-first* (OpenAPI Generator): najpierw ustalacie kontrakt `openapi.yaml` między backendem i frontendem, a Gradle generuje interfejsy kontrolerów i DTO — bardzo popularne w większych projektach Java/Kotlin!
-* **Jednolity format błędów — `ProblemDetail` (RFC 7807 / Spring 6+):** zamiast wymyślać własny JSON dla błędów, zwracaj standardowe pola `type`, `title`, `status`, `detail`, `instance` przez `@RestControllerAdvice`.
+* **Jednolity format błędów — `ProblemDetail` (RFC 9457 — następca RFC 7807 / Spring 6+):** zamiast wymyślać własny JSON dla błędów, zwracaj standardowe pola `type`, `title`, `status`, `detail`, `instance` przez `@RestControllerAdvice`.
 
 ---
 

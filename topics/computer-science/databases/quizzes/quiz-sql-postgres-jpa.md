@@ -12,7 +12,7 @@ updated: 2026-12-30
 # Quiz: PostgreSQL, Indeksy, Transakcje i JPA
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika, oceń ją i wyjaśnij braki przed kolejnym pytaniem.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź użytkownika, oceń ją i wyjaśnij braki przed kolejnym pytaniem.
 
 ---
 
@@ -23,7 +23,7 @@ updated: 2026-12-30
 2. **[Partial Index]** Kiedy warto utworzyć indeks częściowy (`WHERE status = 'FAILED'`) zamiast zwykłego indeksu na kolumnie `status`?
    * *Kryteria:* niska selektywność większości wartości vs rzadki przypadek (np. 1% rekordów), mniejszy rozmiar indeksu i brak spowolnienia zapisu pozostałych 99% wierszy.
 3. **[Poziomy izolacji]** Jaki jest domyślny poziom izolacji w PostgreSQL, jak działa tam MVCC i czym różni się od `REPEATABLE READ`?
-   * *Kryteria:* `READ COMMITTED`; czytelnicy nie blokują pisarzy (snapshoty); w `REPEATABLE READ` cała transakcja widzi snapshot z początku transakcji i może rzucić błąd serializacji przy konflikcie zapisu.
+   * *Kryteria:* `READ COMMITTED`; czytelnicy nie blokują pisarzy (snapshoty); w `REPEATABLE READ` cała transakcja widzi snapshot z chwili pierwszego zapytania i rzuca `40001` przy konflikcie zapisu tego samego wiersza (ale nadal dopuszcza *Write Skew*, przed którym chroni dopiero `SERIALIZABLE` / SSI).
 4. **[Locking]** System sprzedaży biletów: 5000 osób próbuje kupić ostatnie 10 miejsc naraz. Wybierasz Optimistic czy Pessimistic locking? Dlaczego?
    * *Kryteria:* Pessimistic (`SELECT ... FOR UPDATE`) albo atomowy `UPDATE ... WHERE status = 'FREE'`; Optimistic wywołałoby lawinę `OptimisticLockException` i retry storms.
 5. **[JPA Dirty Checking]** Pobierasz encję w metodzie `@Transactional`, zmieniasz jedno pole przez setter i **nie** wołasz `repository.save()`. Czy zmiana trafi do bazy?

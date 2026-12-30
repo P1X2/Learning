@@ -40,8 +40,8 @@ Nie próbuj uczyć się wszystkiego naraz (np. Kafki, Kubernetesa i Programowani
 - [ ] **Dział Bazy Danych:** ukończyć [`databases/roadmap.md`](../databases/roadmap.md) (PostgreSQL/`EXPLAIN`, JPA N+1, CAP, MongoDB, Cassandra, Redis, BigQuery + oba quizy HTML).
 - [ ] **Dział DSA (Etap 3):** Heap/PriorityQueue, Backtracking, Trie — łącznie ~50 zadań.
 
-### Miesiąc 4 (Kwiecień): Chmura, Kafka, K8s, System Design + CV & Bank STAR
-- [ ] **Dział Chmura/Architektura:** ukończyć [`cloud-and-architecture/roadmap.md`](../cloud-and-architecture/roadmap.md) (AWS/GCP, Kafka + Outbox, K8s Probes, Obserwowalność + oba quizy HTML).
+### Miesiąc 4 (Kwiecień): Chmura, Messaging, Terraform, K8s, System Design + CV & Bank STAR
+- [ ] **Dział Chmura/Architektura:** ukończyć [`cloud-and-architecture/roadmap.md`](../cloud-and-architecture/roadmap.md) (GCP/Azure + AWS, Terraform, CI/CD, Kafka/RabbitMQ/Redis/PubSub/Service Bus, K8s Probes, Obserwowalność + 3 quizy HTML).
 - [ ] **Dział DSA (Etap 4):** Grafy (BFS/DFS/Topo), Intervals, 1D DP + [`quiz-leetcode-patterns.md`](../algorithms-and-data-structures/quizzes/quiz-leetcode-patterns.md).
 - [ ] **System Design:** przećwiczyć 6 case'ów wg [`system-design-guide.md`](notes/system-design-guide.md).
 - [ ] **Przygotowanie aplikacyjne:** napisać nowe CV (EN) + spisać 7 historii STAR z Accenture wg [`accenture-consulting-to-star.md`](notes/accenture-consulting-to-star.md) + zrobić listę 15–20 firm (Tier 2 i Tier 1).

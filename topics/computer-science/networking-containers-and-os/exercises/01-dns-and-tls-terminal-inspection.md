@@ -7,7 +7,7 @@
 ## Kroki do wykonania na Macu
 1. Odpytaj DNS o różne rekordy:
    * `dig A github.com` (adresy IPv4 + czas TTL)
-   * `dig AAAA github.com` (adresy IPv6)
+   * `dig AAAA google.com` (adresy IPv6 — `github.com` nie publikuje rekordów AAAA!)
    * `dig MX gmail.com` (serwery pocztowe)
    * `dig TXT google.com` (rekordy SPF/weryfikacyjne)
 2. Wykonaj `curl -v https://api.github.com/zen` i wskaż w logu:

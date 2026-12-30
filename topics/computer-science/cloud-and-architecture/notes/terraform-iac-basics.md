@@ -58,6 +58,6 @@ Terraform pamięta, co utworzył w chmurze, w pliku stanu **`terraform.tfstate`*
 ## 3. Standardowy workflow (4 komendy)
 
 1. `terraform init` — pobiera providery i konfiguruje backend stanu.
-2. `terraform plan` — robi *dry-run*: pokazuje dokładnie co zostanie dodane (`+`), zmienione (`~`) lub zniszczone (`-`) **bez dotykania chmury** (zawsze uruchamiane na Pull Requeście!).
+2. `terraform plan` — robi *dry-run*: odświeża stan przez API chmury (zakładając lock na remote state) i pokazuje dokładnie co zostanie dodane (`+`), zmienione (`~`) lub zniszczone (`-`) **bez modyfikowania zasobów w chmurze** (zawsze uruchamiane na Pull Requeście!).
 3. `terraform apply` — wprowadza zaplanowane zmiany w chmurze.
 4. `terraform destroy` — usuwa zarządzane zasoby (np. czyszczenie środowiska testowego).

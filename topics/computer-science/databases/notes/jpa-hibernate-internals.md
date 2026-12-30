@@ -33,5 +33,5 @@ updated: 2026-12-30
 ## 3. Klasyczne pułapki Hibernate
 
 1. **Paginacja (`Pageable`) + `JOIN FETCH` na kolekcji (`@OneToMany`):** SQL zwraca iloczyn kartezjański wierszy, więc baza nie może nałożyć `LIMIT/OFFSET` na liczbę zamówień. Hibernate pobiera **wszystkie dane do RAM-u** i stronicuje w pamięci (`HHH90003004`)! Naprawa: 2 zapytania (najpierw stronicuj po samych ID, potem `JOIN FETCH WHERE id IN (:ids)`).
-2. **`FetchType.EAGER` na kolekcjach:** zawsze używaj `LAZY` na relacjach i dociągaj świadomie per zapytanie.
+2. **`FetchType.EAGER` (szczególnie domyślny na `@ManyToOne` / `@OneToOne`!):** w JPA kolekcje (`@OneToMany`, `@ManyToMany`) są już domyślnie `LAZY`, natomiast `@ManyToOne` i `@OneToOne` są **domyślnie `EAGER`**! Zawsze ustawiaj jawnie `FetchType.LAZY` na `@ManyToOne`/`@OneToOne`, nigdy nie zmieniaj kolekcji na `EAGER`, a potrzebne relacje dociągaj świadomie per zapytanie.
 3. **Migracje schematu:** zawsze **Flyway** lub **Liquibase** (w testach i na produkcji `spring.jpa.hibernate.ddl-auto=validate`).

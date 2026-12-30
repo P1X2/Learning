@@ -13,7 +13,7 @@ updated: 2026-12-30
 # Quiz: NoSQL, CAP/PACELC, Redis i BigQuery
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika, oceń ją i pogłęb jeśli trzeba.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź użytkownika, oceń ją i pogłęb jeśli trzeba.
 
 ---
 

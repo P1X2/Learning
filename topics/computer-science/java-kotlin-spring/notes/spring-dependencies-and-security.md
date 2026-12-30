@@ -19,7 +19,8 @@ Mapa najważniejszych starterów i bibliotek z ogłoszeń o pracę Java/Kotlin B
 
 | Zależność | Rola w projekcie i o co pytają na rozmowie |
 | :--- | :--- |
-| `spring-boot-starter-web` / `webflux` | Kontrolery REST, Jackson JSON, walidacja `@Valid`, globalna obsługa błędów przez `@RestControllerAdvice` + `ProblemDetail` (RFC 7807) |
+| `spring-boot-starter-web` / `webflux` | Kontrolery REST, Jackson JSON, globalna obsługa błędów przez `@RestControllerAdvice` + `ProblemDetail` (RFC 9457 / następca RFC 7807) |
+| `spring-boot-starter-validation` | Bean Validation (`@Valid`, `@NotBlank`, `@Positive` — od Spring Boot 2.3 **nie** jest już wciągane automatycznie przez `starter-web`!) |
 | `spring-boot-starter-security` + `oauth2-resource-server` | `SecurityFilterChain`, uwierzytelnianie bezstanowe **JWT**, różnica **Authentication** vs **Authorization**, OAuth2 / OIDC |
 | `spring-boot-starter-data-jpa` + `flyway` | Repozytoria, Hibernate, wersjonowanie schematu SQL (zawsze Flyway/Liquibase, nigdy `ddl-auto=update`) |
 | `spring-kafka` | `@KafkaListener`, `KafkaTemplate`, konfiguracja DLQ i serializacji |

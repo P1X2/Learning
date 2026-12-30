@@ -11,5 +11,5 @@ Zaimplementuj strukturę `LRUCache(capacity: Int)` posiadającą metody:
 
 ## Wymagania
 * Obie metody muszą działać w czasie **$O(1)$**.
-* **Nie używaj** `LinkedHashMap(accessOrder = true)` — napisz własną listę dwukierunkową z dwoma strażnikami (`dummyHead`, `dummyTail`) i `HashMap<Int, Node>`.
+* **Nie używaj** `LinkedHashMap(capacity, 0.75f, true)` (z nadpisanym `removeEldestEntry`) — napisz własną listę dwukierunkową z dwoma strażnikami (`dummyHead`, `dummyTail`) i `HashMap<Int, Node>`.
 * **Rozszerzenie:** napisz wariant thread-safe (pomyśl, dlaczego `ConcurrentHashMap` nie wystarczy przy `get()`, który też mutuje kolejność w liście!).

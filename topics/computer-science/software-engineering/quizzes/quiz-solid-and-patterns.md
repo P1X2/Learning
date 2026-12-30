@@ -12,7 +12,7 @@ updated: 2026-12-30
 # Quiz: SOLID, Wzorce Projektowe i Testowanie
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Gdy użytkownik poprosi o ten quiz, zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika, oceń ją (wskaż co było trafne, a czego zabrakło wg kryteriów) i dopiero przejdź do kolejnego pytania. Nie wyświetlaj wszystkich pytań naraz.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź użytkownika, oceń ją (wskaż co było trafne, a czego zabrakło wg kryteriów) i dopiero przejdź do kolejnego pytania. Nie wyświetlaj wszystkich pytań naraz.
 
 ---
 
@@ -21,7 +21,7 @@ updated: 2026-12-30
 1. **[SRP]** Czym jest „powód do zmiany” w zasadzie Single Responsibility Principle? Podaj przykład z aplikacji Spring Boot, w którym klasa ma tylko jedną metodę publiczną, a mimo to łamie SRP.
    * *Kryteria oceny:* rozróżnienie między „1 metoda/1 rzecz” a „1 aktor/oś zmiany”; przykład np. mieszania logiki domenowej, SQL i formatowania maila/PDF w jednej metodzie.
 2. **[OCP]** Jak w Spring Boocie realizuje się Open/Closed Principle, gdy pojawia się nowy typ powiadomienia lub nowy parser plików, bez edycji klasy wywołującej?
-   * *Kryteria oceny:* wspólny interfejs + wstrzyknięcie `List<Strategy>` lub `Map<Type, Strategy>` przez konstruktor.
+   * *Kryteria oceny:* wspólny interfejs + wstrzyknięcie `List<Strategy>` (i zbudowanie `Map<Type, Strategy>` w konstruktorze) lub `Map<String, Strategy>` (klucz = nazwa beana).
 3. **[LSP]** Dlaczego kwadrat dziedziczący po mutowalnym prostokącie (albo `List.of()` rzucające `UnsupportedOperationException` na `.add()`) łamie zasadę podstawienia Liskov?
    * *Kryteria oceny:* LSP dotyczy kontraktu zachowania, nie tylko typów; kod klienta zakładający zachowanie klasy bazowej psuje się w runtime.
 4. **[ISP]** Czym grozi tzw. *fat interface* (np. jeden interfejs łączący odczyt, zapis i administrację) przy pisaniu testów i pod kątem LSP?

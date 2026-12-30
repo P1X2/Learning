@@ -27,7 +27,7 @@ Absolutna podstawa rozmów — ok. 30–40% zadań Easy i wczesnych Medium opier
 ## 2. `HashMap` i `HashSet` pod spodem
 
 * **Idea:** klucz przepuszczany jest przez `hashCode()`, a wynik mapowany jest na numer bucketu (`index = hash & (capacity - 1)`).
-* **Kolizje:** gdy dwa różne klucze trafią w ten sam bucket, tworzą listę wiązaną (w Javie `HashMap` od 8 elementów w buckecie przy `capacity >= 64` zamienia listę w **drzewo czerwono-czarne**, skracając pesymistyczne wyszukiwanie z $O(n)$ do $O(\log n)$).
+* **Kolizje:** gdy dwa różne klucze trafią w ten sam bucket, tworzą listę wiązaną (w Javie `HashMap` przy dodaniu **9. elementu** do jednego bucketu — `> TREEIFY_THRESHOLD = 8` — i przy `capacity >= 64` zamienia listę w **drzewo czerwono-czarne**, skracając pesymistyczne wyszukiwanie z $O(n)$ do $O(\log n)$).
 * **Złożoność:** `put`, `get`, `containsKey`, `remove` działają **średnio w $O(1)$**.
 
 ### Kiedy sięgasz po `HashMap` / `HashSet`?

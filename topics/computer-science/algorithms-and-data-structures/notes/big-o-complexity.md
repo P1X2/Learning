@@ -23,10 +23,10 @@ Jeśli nie masz wcześniejszego doświadczenia z algorytmami, to jest **najważn
 | $O(1)$ | Stały czas — niezależny od rozmiaru $n$ | `arr[5]`, `hashMap.get(key)` |
 | $O(\log n)$ | W każdym kroku odrzucasz **połowę** danych | Binary Search |
 | $O(n)$ | Przeglądasz każdy element raz (lub stałą liczbę razy) | Jedna pętla `for`, HashMap zliczający |
-| $O(n \log n)$ | Dzielisz dane na połówki i każdą warstwę przechodzisz liniowo | `Arrays.sort`, MergeSort, budowanie i opróżnianie Heapa |
+| $O(n \log n)$ | Dzielisz dane na połówki i każdą warstwę przechodzisz liniowo | `Arrays.sort(Object[])` / `Collections.sort` (TimSort), MergeSort, budowanie i opróżnianie Heapa *(uwaga: `Arrays.sort(int[])` używa Dual-Pivot Quicksort — średnio $O(n \log n)$, pesymistycznie $O(n^2)$)* |
 | $O(n^2)$ | Dla każdego z $n$ elementów przeglądasz wszystkie $n$ elementów | Dwie zagnieżdżone pętle `for` (każda para) |
-| $O(2^n)$ | W każdym kroku rozgałęziasz się na 2 decyzje (wziąć / nie wziąć) | Generowanie wszystkich podzbiorów (Backtracking) |
-| $O(n!)$ | Wszystkie możliwe kolejności | Generowanie wszystkich permutacji |
+| $O(2^n)$ / $O(n \cdot 2^n)$ | W każdym kroku rozgałęziasz się na 2 decyzje (wziąć / nie wziąć) | Zliczanie podzbiorów ($O(2^n)$) / generowanie i kopiowanie wszystkich podzbiorów ($O(n \cdot 2^n)$) |
+| $O(n!)$ / $O(n \cdot n!)$ | Wszystkie możliwe kolejności | Zliczanie permutacji ($O(n!)$) / generowanie i kopiowanie wszystkich permutacji ($O(n \cdot n!)$) |
 
 > [!TIP]
 > **Pamięć (Space Complexity):** liczymy dodatkowe struktury (nowe tablice, mapy, zbiory), a **także głębokość stosu wywołań rekurencji (Call Stack)**! Rekurencja schodząca na głębokość $n$ zużywa $O(n)$ pamięci.
@@ -39,11 +39,11 @@ Współczesne środowisko wykonawcze (LeetCode) bezpiecznie wykonuje ~$10^7$ –
 
 | Limit `n` w treści | Akceptowalna złożoność | Podpowiedź, czego szukać |
 | :--- | :--- | :--- |
-| $n \le 12$ | $O(n!)$ | Permutacje / Backtracking |
-| $n \le 20$ – $25$ | $O(2^n)$ | Podzbiory / Backtracking |
+| $n \le 10$ – $12$ | $O(n!)$ | Permutacje / Backtracking |
+| $n \le 20$ | $O(2^n)$ lub $O(n \cdot 2^n)$ | Podzbiory / Backtracking |
 | $n \le 1\,000$ – $5\,000$ | $O(n^2)$ | Dwie pętle, proste 2D DP |
-| $n \le 10^5$ | **$O(n \log n)$ lub $O(n)$** | **HashMap, Two Pointers, Sliding Window, Sortowanie, Heap, Binary Search** |
-| $n \ge 10^7$ | $O(\log n)$ lub $O(1)$ | Binary Search albo wzór matematyczny |
+| $n \le 10^5$ – $10^6$ | **$O(n \log n)$ lub $O(n)$** | **HashMap, Two Pointers, Sliding Window, Sortowanie, Heap, Binary Search** |
+| $n \ge 10^8$ – $10^9$ | $O(\log n)$ lub $O(1)$ | Binary Search albo wzór matematyczny |
 
 ---
 

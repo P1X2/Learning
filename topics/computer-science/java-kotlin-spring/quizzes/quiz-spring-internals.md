@@ -12,7 +12,7 @@ updated: 2026-12-30
 # Quiz: Spring Boot, AOP, Transakcje i Security
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź i oceń ją szczegółowo.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź i oceń ją szczegółowo.
 
 ---
 

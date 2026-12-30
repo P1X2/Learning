@@ -5,7 +5,7 @@
 ---
 
 ## Treść
-Zdefiniuj własną klasę `ListNode(var val: Int, var next: ListNode? = null)` i napisz dwie metody:
+Zdefiniuj własną klasę `class ListNode(var value: Int, var next: ListNode? = null)` (w Javie `int val`) i napisz dwie metody:
 1. `reverseList(head: ListNode?): ListNode?` — odwraca listę w $O(1)$ pamięci.
 2. `hasCycle(head: ListNode?): Boolean` — wykrywa cykl za pomocą algorytmu `slow` / `fast` w $O(1)$ pamięci.
 

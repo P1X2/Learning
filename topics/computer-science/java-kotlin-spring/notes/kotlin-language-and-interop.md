@@ -17,12 +17,12 @@ updated: 2026-12-30
 * **Null-safety:** `String` vs `String?`. Operatory `?.`, Elvis `?:`, bezpieczne rzutowanie `as?`, unikanie `!!` w kodzie produkcyjnym.
 * **`val` vs `var`:** `val` to referencja tylko do odczytu (nie gwarantuje głębokiej niemutowalności kolekcji — `val list = mutableListOf(1)` nadal pozwala modyfikować zawartość; używaj `listOf()` dla read-only).
 * **`data class` vs `sealed class / interface`:**
-  * `data class` generuje `equals`/`hashCode`/`toString`/`copy`/`componentN` (uwaga na encje JPA — lepiej zwykła `class` albo plugin `kotlin-jpa` + ręczne `equals/hashCode` po ID!).
+  * `data class` generuje `equals`/`hashCode`/`toString`/`copy`/`componentN` — **nigdy nie używaj `data class` jako encji JPA (`@Entity`)!** (Jest `final`, `toString()` uruchamia leniwe relacje, a `equals`/`hashCode` na mutowalnych polach psuje `Set`). Dla encji JPA używaj zwykłej `class` **razem z** pluginami `kotlin-jpa` (bezargumentowy konstruktor) i `all-open` (dla proxy Hibernate), a w `equals`/`hashCode` przy `@GeneratedValue` ID stosuj stały `hashCode()` (np. `javaClass.hashCode()`) + porównanie `id != null && id == other.id` lub niemutowalny klucz biznesowy.
   * `sealed` pozwala na wyczerpujący `when` sprawdzany przez kompilator.
 * **`inline` i `reified`:** obchodzi *type erasure* na JVM — w ciele funkcji `inline fun <reified T>` masz pełny dostęp do `T::class.java` (częste w mapperach JSON / Jackson `readValue<T>`).
 * **Scope functions (`let`, `run`, `with`, `apply`, `also`):**
   * Zwracają **obiekt** odbiorcy: `apply` (`this`, konfiguracja obiektu) i `also` (`it`, efekty uboczne jak logowanie).
-  * Zwracają **wynik lambdy**: `let` (`it`, szczególnie w `value?.let { ... }`) i `run` (`this`).
+  * Zwracają **wynik lambdy**: `let` (`it`, szczególnie w `value?.let { ... }`), `run` (`this`, wywoływane jako extension) oraz `with(obj) { ... }` (`this`, przekazywane jako argument).
 
 ---
 

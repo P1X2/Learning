@@ -17,7 +17,7 @@ Na poziomie Mid / wczesny Senior rozmowa z System Design nie sprawdza pamięci e
 ## Stały schemat 45-minutowej rozmowy (5 kroków)
 
 1. **Doprecyzowanie wymagań (5 min):**
-   * *Funkcjonalne:* 3–4 główne akcje użytkownika (reszte świadomie odetnij).
+   * *Funkcjonalne:* 3–4 główne akcje użytkownika (resztę świadomie odetnij).
    * *Niefunkcjonalne:* skala (DAU, QPS odczytu vs zapisu), wymagana latencja, spójność (*strong* vs *eventual consistency*).
    * *Szybkie szacunki:* czy system jest **read-heavy** czy **write-heavy**?
 2. **API i model danych (5–7 min):**

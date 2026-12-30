@@ -13,7 +13,7 @@ updated: 2026-12-30
 # Quiz: Sieci, DNS, HTTP, TLS, Load Balancing
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika i oceń ją wg kryteriów.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź użytkownika i oceń ją wg kryteriów.
 
 ---
 
@@ -32,4 +32,4 @@ updated: 2026-12-30
 6. **[Kody HTTP & LB]** Użytkownik dostaje `504 Gateway Timeout` zamiast `500`. Co to oznacza? A czym różni się Load Balancer L4 od L7?
    * *Kryteria:* `504` = proxy/LB nie doczekało się odpowiedzi z backendu przed swoim timeoutem; L4 balansuje po IP/porcie (TCP), L7 rozumie HTTP (ścieżki, nagłówki).
 7. **[CORS]** Dlaczego zapytanie działa z `curl`a/Postmana, a przeglądarka je blokuje błędem CORS?
-   * *Kryteria:* CORS egzekwuje **przeglądarka** (Same-Origin Policy) przy różnych originach, wysyłając preflight `OPTIONS` i sprawdzając `Access-Control-Allow-Origin`.
+   * *Kryteria:* CORS egzekwuje **przeglądarka** (Same-Origin Policy) przy różnych originach, sprawdzając `Access-Control-Allow-Origin` (a dla żądań *non-simple*, np. `application/json` lub z nagłówkiem `Authorization`, wysyłając najpierw preflight `OPTIONS`).

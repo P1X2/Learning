@@ -5,7 +5,7 @@
 ---
 
 ## Treść
-Utwórz w lokalnym folderze ćwiczeniowym prosty projekt Terraforma opisujący infrastrukturę dla jednego mikroserwisu backendowego (wybierz **GCP** albo **Azure** — nie musisz mieć płatnego konta, wystarczy przejść `terraform init`, `terraform validate` i podejrzeć składnię/plan lub uruchomić przeciwko darmowemu LocalStack/testom).
+Utwórz w lokalnym folderze ćwiczeniowym prosty projekt Terraforma opisujący infrastrukturę dla jednego mikroserwisu backendowego (wybierz **GCP** albo **Azure** — nie musisz mieć płatnego konta, wystarczy przejść `terraform init -backend=false`, `terraform validate` oraz napisać prosty test `terraform test` z `mock_provider` z Terraforma 1.7+, albo skorzystać z darmowego emulatora np. Pub/Sub / `fake-gcs-server` / Azurite).
 
 ## Wymagania
 1. Zdefiniuj pliki `providers.tf`, `variables.tf`, `main.tf`, `outputs.tf`.

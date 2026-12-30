@@ -24,7 +24,7 @@ Zestawienie wymagań na podstawie ogłoszeń z polskich i europejskich portali r
 | **Spring Boot** | DI/IoC, AOP i `@Transactional`, REST API, Spring Security (JWT/OAuth2), Spring Data JPA, walidacja | Zawsze | [Spring IoC/AOP](../../java-kotlin-spring/notes/spring-ioc-di-and-aop.md), [Zależności Springa](../../java-kotlin-spring/notes/spring-dependencies-and-security.md) |
 | **SOLID i Clean Code** | Zasady SOLID, wzorce projektowe (Strategy, Proxy, Factory), refaktoryzacja | Bardzo często (code review / zadania) | [Inżynieria oprogramowania i SOLID](../../software-engineering/README.md) |
 | **Relacyjne SQL** | PostgreSQL, indeksy (B-Tree, złożone), `EXPLAIN`, transakcje (ACID, izolacja), problem N+1 w Hibernate, Flyway | Zawsze (jedno z najczęstszych pytań praktycznych) | [Indeksy PostgreSQL](../../databases/notes/postgresql-indexes-and-explain.md), [JPA pod spodem](../../databases/notes/jpa-hibernate-internals.md) |
-| **Testowanie** | JUnit 5, Mockito / MockK, testy integracyjne ze **Testcontainers** (zamiast samego H2) | Bardzo często | [Piramida testów](../../software-engineering/notes/testing-pyramid-and-tdd.md) |
+| **Testowanie** | JUnit 5, Mockito / MockK, testy integracyjne z **Testcontainers** (zamiast samego H2) | Bardzo często | [Piramida testów](../../software-engineering/notes/testing-pyramid-and-tdd.md) |
 | **Docker + Git + CI/CD** | Dockerfile (multi-stage), Docker Compose, podstawy konteneryzacji i pipeline'ów | Często | [Docker vs VM](../../networking-containers-and-os/notes/docker-vs-virtual-machines.md) |
 | **Angielski B2/C1** | Swobodna rozmowa techniczna, opis architektury, pisanie dokumentacji | Obowiązkowe niemal wszędzie | [STAR i angielski](accenture-consulting-to-star.md) |
 

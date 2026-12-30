@@ -23,7 +23,7 @@ updated: 2026-12-30
 
 ## 2. `HashMap` vs `ConcurrentHashMap`
 
-* **`HashMap` (od Java 8):** tablica bucketów (domyślnie `16`, `loadFactor = 0.75`). Przy >75% zapełnienia następuje *rehashing* (podwojenie tablicy). Gdy w jednym buckecie trafi się `>= 8` kolizji (przy tablicy min. 64), lista wiązana zamienia się w **drzewo czerwono-czarne** ($O(n) \to O(\log n)$). Nie jest bezpieczna wątkowo!
+* **`HashMap` (od Java 8):** tablica bucketów (domyślnie `16`, `loadFactor = 0.75`). Przy >75% zapełnienia następuje *rehashing* (podwojenie tablicy). Gdy do jednego bucketu z 8 elementami trafi **9. kolizyjny element** (`> TREEIFY_THRESHOLD = 8`, przy tablicy min. 64), lista wiązana zamienia się w **drzewo czerwono-czarne** ($O(n) \to O(\log n)$). Nie jest bezpieczna wątkowo!
 * **`ConcurrentHashMap`:**
   * Odczyty są w większości bez blokad (`volatile`).
   * Zapisy używają **CAS** (dla pustego bucketu) oraz `synchronized` wyłącznie na **pierwszym węźle pojedynczego bucketu** — zamiast blokować całą mapę jak `Collections.synchronizedMap`.

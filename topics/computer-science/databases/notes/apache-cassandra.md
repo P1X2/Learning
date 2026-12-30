@@ -28,9 +28,9 @@ Zasada projektowania jest odwrotna niż w SQL:
 1. Najpierw wypisujesz **wszystkie zapytania** aplikacji.
 2. Dla każdego zapytania tworzysz **dedykowaną tabelę** (świadoma denormalizacja i duplikacja danych!).
 
-### Anatomia klucza: `PRIMARY KEY ((partition_key), clustering_key_1, clustering_key_2)`
-* **Partition Key (`(user_id)` lub złożony `((tenant_id, day))`):** wyznacza przez funkcję skrótu, **na których węzłach w klastrze** leży wiersz. Każde zapytanie `SELECT` musi podawać pełny Partition Key!
-  * *Pułapka Hot Partition:* jeśli wszystkie rekordy trafią pod jeden Partition Key (np. `day = '2026-12-30'`), jeden węzeł dostanie cały ruch. Rozwiązanie: dodanie *bucketingu* (np. `((day, bucket_0_to_99))`).
+### Anatomia klucza: `PRIMARY KEY ((partition_key_1, partition_key_2), clustering_key_1, clustering_key_2)`
+* **Partition Key (prosty `user_id` lub złożony `(tenant_id, day)` — w klauzuli CQL `PRIMARY KEY ((tenant_id, day), created_at)`):** wyznacza przez funkcję skrótu, **na których węzłach w klastrze** leży wiersz. Każde zapytanie `SELECT` musi podawać pełny Partition Key!
+  * *Pułapka Hot Partition:* jeśli wszystkie rekordy trafią pod jeden Partition Key (np. `day = '2026-12-30'`), jeden węzeł dostanie cały ruch. Rozwiązanie: dodanie *bucketingu*, np. `PRIMARY KEY ((day, bucket_0_to_99), created_at, event_id)`.
 * **Clustering Key:** decyduje o **sortowaniu wierszy na dysku wewnątrz tej samej partycji** (np. `created_at DESC`) — dzięki temu zapytania zakresowe po dacie są błyskawiczne!
 
 ---

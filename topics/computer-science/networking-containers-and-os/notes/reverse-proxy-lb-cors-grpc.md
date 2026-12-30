@@ -24,7 +24,7 @@ updated: 2026-12-30
 ## 2. CORS (Cross-Origin Resource Sharing)
 
 * **Częste nieporozumienie:** CORS to zabezpieczenie **przeglądarki** (Polityka Same-Origin), a nie serwera! Dlatego w Postmanie lub `curl`u API działa, a na froncie wybucha.
-* Jeśli frontend z `https://app.pl` wysyła request na inny *origin* (`https://api.pl` lub inny port `localhost:3000` → `localhost:8080`), przeglądarka wysyła najpierw zapytanie **`OPTIONS` (preflight)** i wymaga od backendu nagłówka `Access-Control-Allow-Origin`.
+* Jeśli frontend z `https://app.pl` wysyła request na inny *origin* (`https://api.pl` lub inny port `localhost:3000` → `localhost:8080`), przeglądarka zawsze sprawdza nagłówek `Access-Control-Allow-Origin` w odpowiedzi. Dodatkowo dla żądań **nie-prostych** (*non-simple*, np. `PUT`/`DELETE`/`PATCH`, `Content-Type: application/json` albo własny nagłówek `Authorization`) przeglądarka wysyła najpierw zapytanie **`OPTIONS` (preflight)**! (*Proste żądania `GET`/`HEAD`/`POST` z `text/plain` lub `multipart/form-data` i bez niestandardowych nagłówków omijają preflight).*
 
 ---
 

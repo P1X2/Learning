@@ -11,7 +11,7 @@ updated: 2026-12-30
 # Quiz: Wzorce LeetCode i Wybór Algorytmu
 
 > [!NOTE]
-> **Instrukcja dla Antigravity:** Zadawaj pytania **po jednym**, czekaj na odpowiedź użytkownika i po ocenie przechodź dalej. Przy pytaniach o dobór wzorca dopytaj też o złożoność czasową i pamięciową.
+> **Instrukcja dla Antigravity:** W Fazie 1 generuj interaktywny quiz HTML (`Generative UI` — radio/checkboxy), a w Fazie 2 zadawaj pytania otwarte **po jednym**, czekaj na odpowiedź użytkownika i po ocenie przechodź dalej. Przy pytaniach o dobór wzorca dopytaj też o złożoność czasową i pamięciową.
 
 ---
 
@@ -24,7 +24,7 @@ updated: 2026-12-30
 3. **[Binary Search]** Dlaczego piszemy `left + (right - left) / 2` oraz kiedy w pętli dajemy `while (left <= right)`?
    * *Kryteria:* ochrona przed *integer overflow*; `<=` dla przedziału domkniętego, gdy 1-elementowy przypadek `left == right` też wymaga sprawdzenia.
 4. **[BST pułapka]** Dlaczego sprawdzanie wyłącznie `node.left.val < node.val < node.right.val` NIE wystarcza do walidacji poprawnego BST?
-   * *Kryteria:* każdy węzeł w prawym poddrzewie musi być większy od wszystkich przodków na ścieżce w lewo — trzeba przekazywać granice `(min, max)`.
+   * *Kryteria:* każdy węzeł w prawym poddrzewie danego przodka musi być od niego większy, a w lewym poddrzewie — mniejszy (dlatego przekazujemy w dół drzewa przedział `(min, max)`).
 5. **[BFS vs DFS]** Kiedy w grafie **bez wag** musisz użyć BFS zamiast DFS?
    * *Kryteria:* gdy szukasz **najkrótszej ścieżki** (minimalnej liczby krawędzi/kroków), bo BFS przeszukuje warstwami odległości.
 6. **[Topological Sort]** Jak za pomocą algorytmu Kahna (stopnie wejściowe `inDegree`) wykryć cykl w grafie skierowanym (np. *Course Schedule*)?
