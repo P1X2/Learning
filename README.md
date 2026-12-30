@@ -13,5 +13,5 @@ Zasady organizacji repozytorium opisuje [`GEMINI.md`](GEMINI.md), a szablony now
 | Radio i nasłuch | [`topics/radio/`](topics/radio/README.md) | Odbiorniki (Tecsun PL-330 / PL-520), pasma w Polsce, notatki |
 | Computer Science i rekrutacja | [`topics/computer-science/`](topics/computer-science/README.md) | Baza wiedzy CS (DSA, Java/Kotlin/Spring, Bazy, Chmura, Sieci/Docker) + plan rozmów Java/Kotlin |
 
-### Narzędzia w katalogu głównym
-* [`job-search-tracker.xlsx`](job-search-tracker.xlsx) — arkusz Excel z badaniem widełek płacowych (PL / UE B2B), postępem nauki CS oraz śledzeniem aplikacji (Tier 1 / Tier 2) i retrospektywami rozmów.
+### Narzędzia i pipeline rekrutacyjny
+* [`job-search/`](job-search/README.md) — zautomatyzowany pipeline AI do oceny ofert, tworzenia dopasowanego CV (`cv.md` → HTML/PDF) oraz śledzenia aplikacji w [`job-search/job-search-tracker.xlsx`](job-search/job-search-tracker.xlsx).

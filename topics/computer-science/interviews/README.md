@@ -16,7 +16,8 @@ Sekcja łącząca wymagania realnego rynku pracy (ogłoszenia z JustJoinIT, NoFl
 ## Roadmapa i tracker Excel
 
 * **[Roadmapa Master (6 miesięcy + od czego zacząć w Tygodniu 1)](roadmap.md)**
-* **[Arkusz Excel: Widełki, Postępy CS i Aplikacje (`job-search-tracker.xlsx`)](../../../job-search-tracker.xlsx)**
+* **[Pipeline AI & CV (`job-search/`)](../../../job-search/README.md)**
+* **[Arkusz Excel: Widełki, Postępy CS i Aplikacje (`job-search-tracker.xlsx`)](../../../job-search/job-search-tracker.xlsx)**
 
 ## Notatki (`notes/`)
 

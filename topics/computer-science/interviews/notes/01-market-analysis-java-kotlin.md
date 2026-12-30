@@ -65,4 +65,4 @@ Według danych z **JustJoinIT**, **NoFluffJobs**, **Bulldogjob** oraz kontraktó
 | **Remote UE Nearshoring / Zachód (EUR)** | **3 500 – 6 000 EUR** (CEE) / **5 500 – 8 000 EUR** (Zachód) | — | Samodzielność, Testcontainers, K8s, live coding + komunikacja |
 
 * **Specyfika GCP i Azure w Polsce:** poza klasycznymi projektami AWS, właśnie **GCP** (scale-upy, AdTech, nowoczesny fintech, BigQuery + GKE + Pub/Sub) i **Azure** (duże banki, ubezpieczenia, globalny consulting i enterprise — AKS + Service Bus/Event Hubs + Cosmos DB) dominują w ogłoszeniach łączących Javę/Kotlina z chmurą.
-* **Zbiorczy arkusz:** widełki oraz śledzenie Twoich aplikacji znajdują się w [`job-search-tracker.xlsx`](../../../../job-search-tracker.xlsx) w głównym katalogu repozytorium.
+* **Zbiorczy arkusz i pipeline AI:** widełki, śledzenie aplikacji i skrypty do dopasowywania CV znajdują się w [`job-search/`](../../../../job-search/README.md) ([`job-search-tracker.xlsx`](../../../../job-search/job-search-tracker.xlsx)).

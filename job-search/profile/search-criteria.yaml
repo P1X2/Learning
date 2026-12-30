@@ -1,0 +1,86 @@
+target_roles:
+  - "Backend Developer"
+  - "Java Developer"
+  - "Kotlin Developer"
+  - "Software Engineer"
+  - "JVM Developer"
+
+experience_years: 3
+
+work_models:
+  - "remote"
+  - "hybrid"
+
+salary_targets:
+  pl_b2b_net_min: 16000
+  pl_b2b_net_target: 19000
+  pl_uop_gross_min: 13000
+  eu_b2b_eur_min: 3800
+
+must_have_keywords:
+  - java
+  - kotlin
+  - spring
+  - spring boot
+  - sql
+  - postgres
+  - postgresql
+  - rest
+
+cloud_preferred:
+  - gcp
+  - google cloud
+  - bigquery
+  - pub/sub
+  - pubsub
+  - gke
+  - cloud run
+  - azure
+  - aks
+  - service bus
+  - event hubs
+  - cosmos db
+
+bonus_keywords:
+  - kafka
+  - rabbitmq
+  - redis
+  - mongodb
+  - cassandra
+  - docker
+  - kubernetes
+  - k8s
+  - terraform
+  - testcontainers
+  - coroutines
+  - webflux
+  - aws
+  - microservices
+  - ci/cd
+  - github actions
+  - azure devops
+  - opentelemetry
+  - prometheus
+  - junit
+  - mockk
+  - mockito
+  - flyway
+  - liquibase
+  - graphql
+  - grpc
+  - openapi
+
+exclude_keywords:
+  - "android only"
+  - "jetpack compose"
+  - "ios"
+  - "swift"
+  - "php"
+  - "laravel"
+  - "c# / .net"
+  - "ruby on rails"
+  - "100% onsite"
+  - "stacjonarnie 5 dni"
+  - "principal engineer"
+  - "8+ years"
+  - "10+ years"
