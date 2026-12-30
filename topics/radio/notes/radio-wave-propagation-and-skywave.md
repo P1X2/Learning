@@ -7,7 +7,7 @@ tags:
   - skywave
   - ionosphere
   - hf
-updated: 2026-12-10
+updated: 2026-12-24
 ---
 
 # Propagacja fal radiowych i skywave
@@ -63,10 +63,19 @@ Jonosfera to obszar gazu o gęstości wolnych elektronów rosnącej wraz z wysok
 
 ---
 
-## 4. Pogoda kosmiczna i zjawiska specjalne
+## 4. Pogoda kosmiczna, cykl słoneczny i zwykła pogoda
 
-* **11-letni cykl słoneczny i `SFI` (*Solar Flux Index*):** przy wysokim `SFI` (`150–250`) otwierają się wysokie pasma (`21–28 MHz`); w minimum (`~70`) aktywność skupia się niżej (`7–14 MHz`).
-* **Burze geomagnetyczne (`Kp`):** skok indeksu `Kp` (`5+`) pogarsza odbicie i zwiększa tłumienie w jonosferze, szczególnie na trasach biegnących blisko biegunów.
+### 11-letni cykl słoneczny — „pory roku słonecznego”
+
+* **Maksimum słoneczne („lato słoneczne”, wysoki `SFI` `150–250+`):** dużo plam na Słońcu silnie jonizuje warstwę **`F`**, dzięki czemu rośnie **`MUF`**. Ożywają wtedy wysokie pasma dzienne (**`17 m`–`10 m`**, **`16 m`–`11 m`**), dając globalne zasięgi nawet na małych mocach i krótkich antenach (np. `5 m` drutu). Minusem bywają częstsze rozbłyski słoneczne (chwilowe zaniki fal dziennych, tzw. *radio blackouts*) i burze geomagnetyczne.
+* **Okresy przejściowe („wiosna / jesień słoneczna”, średni `SFI` `100–150`):** często najstabilniejsze warunki — dobrze działają `20 m`, `17 m`, `15 m` oraz `31 m`, `25 m`, `19 m`, przy mniejszej liczbie gwałtownych burz.
+* **Minimum słoneczne („zima słoneczna”, niski `SFI` `~65–90`):** słabsza jonizacja warstwy `F` obniża `MUF`, więc górne pasma (**`10 m`–`13 m`**, **`11 m`–`15 m`**) bywają niemal puste. Jednocześnie **słabnie tłumienie w warstwie `D`**, dlatego błyszczą niższe pasma nocne (**`160 m`**, **`80 m`**, **`60 m`**, **`49 m`**, **`40 m`**, **`41 m`**, **`31 m`**) oraz niezawodne **`20 m`** w dzień.
+* **Efekt równonocy (marzec–kwiecień, wrzesień–październik):** ustawienie pola magnetycznego Ziemi względem wiatru słonecznego sprzyja wtedy dalekiemu DX międzykontynentalnemu.
+
+### Co sprawdzać przed nasłuchem i inne zjawiska
+
+* **Indeksy `SFI` i `Kp` (np. `solarham.com`, `spaceweatherlive.com`):** im wyższy `SFI`, tym lepiej dla pasm `15–28 MHz`; dla indeksu geomagnetycznego **`Kp`** optymalny jest zakres **`0–2`** — skok **`Kp ≥ 5`** oznacza burzę geomagnetyczną, która silnie tłumi sygnały (szczególnie na trasach biegnących blisko biegunów).
+* **Zwykła pogoda (chmury, mgła, mżawka):** praktycznie **nie tłumi** fal krótkich (przy długości fali rzędu kilkudziesięciu metrów krople wody są dla niej przezroczyste). Realnie przeszkadzają **wyładowania atmosferyczne z burz (`QRN`)**, ewentualne trzaski statyczne na mokrej antenie zewnętrznej oraz lokalne **zakłócenia domowe (`QRM`)** z zasilaczy, ładowarek i LED-ów.
 * **Grey Line:** pas wzdłuż granicy dnia i nocy (warstwa D już zanikła po nocnej stronie, a warstwa F wciąż dobrze odbija) — sprzyja bardzo dalekim połączeniom.
 * **Fading:** falowanie głośności na falach krótkich i średnich wynikające z nakładania się kilku odbić o różnej fazie i falowania samej jonosfery.
 * **Wyjątki na VHF (FM `87,5–108 MHz`):** inwersja troposferyczna (*tropo*) oraz letnie obłoki *Sporadic-E* potrafią okresowo przenieść sygnały FM na `500–2000 km`.
