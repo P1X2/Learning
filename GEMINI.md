@@ -45,10 +45,17 @@ Learning/
 
 ---
 
-## Zasady dla ćwiczeń (`labs/`)
+## Zasady dla ćwiczeń (`labs/`) i dziedzin `computer-science/`
 
 * Każdy osobny eksperyment lub mini-projekt trzymaj w podkatalogu `topics/<topic>/labs/<lab-name>/` z krótkim `README.md` (szablon: [`_templates/lab-readme.md`](_templates/lab-readme.md)).
 * Nie commituj środowisk wirtualnych (`.venv/`), `node_modules/` ani plików `.env` z sekretami.
+* W katalogu `topics/computer-science/<domain>/` obowiązuje wysoka granularność oraz ścisła współpraca z **Antigravity**:
+  * **Jedno pojęcie = jedna notatka** w `notes/` (np. jeden algorytm, jedna struktura danych, jedna zasada SOLID). Notatki są jedynym źródłem prawdy (*single source of truth*) dla Obsidiana i Antigravity.
+  * **Jedno zadanie = jeden plik** w `exercises/` (do samodzielnej realizacji — głównie **Kotlin i Java**, z przeplataniem **Pythonem** w DSA).
+  * **Jeden temat quizu = jeden plik** w `quizzes/` — quizy przeprowadza się dwufazowo w **Antigravity**:
+    1. **Faza 1 (utrwalanie):** interaktywny quiz HTML (`Generative UI` — radio/checkboxy, natychmiastowy feedback i wynik).
+    2. **Faza 2 (szlif pod rozmowę):** tryb otwarty na czacie (pytanie po pytaniu bez podpowiedzi A/B/C/D).
+  * **Postęp:** każda dziedzina ma `roadmap.md`, w którym odhaczamy postępy.
 
 ---
 
