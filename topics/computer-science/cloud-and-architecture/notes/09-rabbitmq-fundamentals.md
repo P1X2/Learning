@@ -35,10 +35,23 @@ W RabbitMQ producent **nigdy nie wysyła wiadomości bezpośrednio do kolejki** 
 * **Prefetch Count (QoS):** mówi brokerowi, ile niepotwierdzonych wiadomości może naraz wysłać do jednego konsumenta (np. `prefetch = 10`), żeby jeden szybki lub zablokowany pod nie zabrał wszystkich zadań.
 * **Dead Letter Exchange (DLX) / DLQ:** jeśli konsument odrzuci wiadomość (`NACK` z `requeue = false`) albo wygaśnie jej TTL, RabbitMQ automatycznie przerzuca ją na skonfigurowany `x-dead-letter-exchange` → kolejka **DLQ** (zapobiega nieskończonej pętli *poison pill*).
 * **Trwałość:** zarówno kolejka (`durable = true`), jak i sama wiadomość (`deliveryMode = 2` / persistent) muszą być oznaczone jako trwałe, żeby przetrwać restart brokera.
+* **Publisher Confirms:** po stronie producenta samo `send()` nie gwarantuje, że broker przyjął wiadomość — włączasz *Publisher Confirms*, żeby RabbitMQ potwierdził zapis.
 
 ---
 
-## 3. RabbitMQ vs Apache Kafka — kiedy co wybrać?
+## 3. Typy kolejek w RabbitMQ (Classic vs Quorum vs Streams)
+
+| Typ kolejki | Jak działa? | Kiedy używać? |
+| :--- | :--- | :--- |
+| **`Classic`** (`x-queue-type: classic`) | Pojedynczy węzeł (brak replikacji — *Classic Mirrored Queues* zostały usunięte w RabbitMQ 4.0!) | Tymczasowe/nietrwałe kolejki, prosty pojedynczy broker, `exclusive` / `auto-delete` |
+| **`Quorum`** (`x-queue-type: quorum`) | Replikowana w klastrze algorytmem konsensusu **Raft**; wbudowany licznik prób `x-delivery-limit` (ochrona przed *poison pill*!) | **Domyślny standard produkcyjny** dla ważnych kolejek roboczych w klastrze HA |
+| **`Stream`** (`x-queue-type: stream`) | Trwały, append-only log (od RabbitMQ 3.9); wiadomość **nie znika** po odczycie, konsument może zrobić **replay** po offsecie | Duży fan-out, bardzo wysoka przepustowość lub potrzeba ponownego odczytu historii |
+
+* **Wzorzec opóźnionego Retry (TTL + DLX):** zanim przerzucisz wiadomość na końcową `DLQ`, kierujesz ją do pomocniczej kolejki `orders.retry` z `x-message-ttl` (np. 30 s) i bez aktywnego konsumenta — po wygaśnięciu TTL wraca przez DLX do kolejki głównej. *(W Quorum Queues licznik prób `x-delivery-limit` automatycznie przerywa pętlę i przenosi wiadomość na DLQ).*
+
+---
+
+## 4. RabbitMQ vs Apache Kafka — kiedy co wybrać?
 
 | Kryterium | **RabbitMQ** | **Apache Kafka** |
 | :--- | :--- | :--- |
